@@ -1,0 +1,17 @@
+{
+  "images_total": 1795,
+  "csvs_total": 31,
+  "manifest_rows": 1795,
+  "missing_segment_images": 0,
+  "images_with_no_objects": 1066,
+  "split_counts": {
+    "train": 1118,
+    "test": 337,
+    "val": 340
+  },
+  "label_counts": {
+    "safe": 1066,
+    "blocked": 729
+  },
+  "segment_count": 83
+}

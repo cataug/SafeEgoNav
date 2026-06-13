@@ -1,0 +1,146 @@
+[
+  {
+    "variant": "tiny",
+    "seed": 42,
+    "weights": "/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/tiny_seed42/best.pt",
+    "thresholds": {
+      "hazard_thr": 0.4,
+      "blocked_thr": 0.4
+    },
+    "raw_test": {
+      "accuracy": 0.49554896142433236,
+      "macro_f1": 0.23898809523809528,
+      "unsafe_miss": 0.6090225563909775,
+      "false_safe": 0.6090225563909775
+    },
+    "tuned_test": {
+      "accuracy": 0.142433234421365,
+      "macro_f1": 0.10432677817962628,
+      "unsafe_miss": 0.07518796992481203,
+      "false_safe": 0.07518796992481203
+    },
+    "n_train": 1118,
+    "n_val": 340,
+    "n_test": 337
+  },
+  {
+    "variant": "tiny",
+    "seed": 43,
+    "weights": "/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/tiny_seed43/best.pt",
+    "thresholds": {
+      "hazard_thr": 0.25,
+      "blocked_thr": 0.2
+    },
+    "raw_test": {
+      "accuracy": 0.5014836795252225,
+      "macro_f1": 0.2434010152284264,
+      "unsafe_miss": 0.5789473684210527,
+      "false_safe": 0.5789473684210527
+    },
+    "tuned_test": {
+      "accuracy": 0.39465875370919884,
+      "macro_f1": 0.14148936170212767,
+      "unsafe_miss": 0.0,
+      "false_safe": 0.0
+    },
+    "n_train": 1118,
+    "n_val": 340,
+    "n_test": 337
+  },
+  {
+    "variant": "tiny",
+    "seed": 44,
+    "weights": "/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/tiny_seed44/best.pt",
+    "thresholds": {
+      "hazard_thr": 0.35,
+      "blocked_thr": 0.3
+    },
+    "raw_test": {
+      "accuracy": 0.5816023738872403,
+      "macro_f1": 0.25804283401057104,
+      "unsafe_miss": 0.7293233082706767,
+      "false_safe": 0.7293233082706767
+    },
+    "tuned_test": {
+      "accuracy": 0.41543026706231456,
+      "macro_f1": 0.19378948990599476,
+      "unsafe_miss": 0.12781954887218044,
+      "false_safe": 0.12781954887218044
+    },
+    "n_train": 1118,
+    "n_val": 340,
+    "n_test": 337
+  },
+  {
+    "variant": "small",
+    "seed": 42,
+    "weights": "/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/small_seed42/best.pt",
+    "thresholds": {
+      "hazard_thr": 0.15,
+      "blocked_thr": 0.2
+    },
+    "raw_test": {
+      "accuracy": 0.6023738872403561,
+      "macro_f1": 0.2847979412886008,
+      "unsafe_miss": 0.5864661654135338,
+      "false_safe": 0.5864661654135338
+    },
+    "tuned_test": {
+      "accuracy": 0.40059347181008903,
+      "macro_f1": 0.17157210401891254,
+      "unsafe_miss": 0.03759398496240601,
+      "false_safe": 0.03759398496240601
+    },
+    "n_train": 1118,
+    "n_val": 340,
+    "n_test": 337
+  },
+  {
+    "variant": "small",
+    "seed": 43,
+    "weights": "/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/small_seed43/best.pt",
+    "thresholds": {
+      "hazard_thr": 0.4,
+      "blocked_thr": 0.4
+    },
+    "raw_test": {
+      "accuracy": 0.44510385756676557,
+      "macro_f1": 0.21408284560591623,
+      "unsafe_miss": 0.6541353383458647,
+      "false_safe": 0.6541353383458647
+    },
+    "tuned_test": {
+      "accuracy": 0.3620178041543027,
+      "macro_f1": 0.18439674489916263,
+      "unsafe_miss": 0.24812030075187969,
+      "false_safe": 0.24812030075187969
+    },
+    "n_train": 1118,
+    "n_val": 340,
+    "n_test": 337
+  },
+  {
+    "variant": "small",
+    "seed": 44,
+    "weights": "/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/small_seed44/best.pt",
+    "thresholds": {
+      "hazard_thr": 0.2,
+      "blocked_thr": 0.2
+    },
+    "raw_test": {
+      "accuracy": 0.4599406528189911,
+      "macro_f1": 0.21341395035885166,
+      "unsafe_miss": 0.7218045112781954,
+      "false_safe": 0.7218045112781954
+    },
+    "tuned_test": {
+      "accuracy": 0.3560830860534125,
+      "macro_f1": 0.13480903565272612,
+      "unsafe_miss": 0.09774436090225563,
+      "false_safe": 0.09774436090225563
+    },
+    "n_train": 1118,
+    "n_val": 340,
+    "n_test": 337
+  }
+]

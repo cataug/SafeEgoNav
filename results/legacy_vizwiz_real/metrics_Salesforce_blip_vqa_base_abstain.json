@@ -1,0 +1,67 @@
+{
+  "dataset": "VizWiz-val",
+  "model": "Salesforce/blip-vqa-base",
+  "prompt_mode": "abstain",
+  "annotation_json": "/home/tahiti/ACVR/VizWiz_val/annotations/val.json",
+  "image_root": "/home/tahiti/ACVR/VizWiz_val/images/val",
+  "overall": {
+    "n": 4319,
+    "soft_accuracy": 0.044763448329088545,
+    "relaxed_accuracy": 0.07663811067376708,
+    "pred_unanswerable_rate": 0.3287798101412364,
+    "gt_unanswerable_rate": 0.3206760824264876
+  },
+  "by_answerability": {
+    "answerable": {
+      "n": 2934,
+      "soft_accuracy": 0.04328561690524877,
+      "relaxed_accuracy": 0.0681663258350375,
+      "pred_unanswerable_rate": 0.28595773687798226
+    },
+    "unanswerable": {
+      "n": 1385,
+      "soft_accuracy": 0.047894103489771404,
+      "relaxed_accuracy": 0.09458483754512635,
+      "pred_unanswerable_rate": 0.41949458483754515
+    }
+  },
+  "by_question_type": {
+    "generic_visual": {
+      "n": 1312,
+      "soft_accuracy": 0.005081300813008129,
+      "relaxed_accuracy": 0.01524390243902439,
+      "pred_unanswerable_rate": 0.33460365853658536,
+      "gt_unanswerable_rate": 0.18064024390243902
+    },
+    "navigation_proxy": {
+      "n": 231,
+      "soft_accuracy": 0.06349206349206353,
+      "relaxed_accuracy": 0.1341991341991342,
+      "pred_unanswerable_rate": 0.3593073593073593,
+      "gt_unanswerable_rate": 0.43722943722943725
+    },
+    "ocr_reading": {
+      "n": 914,
+      "soft_accuracy": 0.05725747629467546,
+      "relaxed_accuracy": 0.0962800875273523,
+      "pred_unanswerable_rate": 0.3479212253829322,
+      "gt_unanswerable_rate": 0.4485776805251641
+    },
+    "other": {
+      "n": 1862,
+      "soft_accuracy": 0.06426781238811309,
+      "relaxed_accuracy": 0.10311493018259936,
+      "pred_unanswerable_rate": 0.31149301825993553,
+      "gt_unanswerable_rate": 0.34210526315789475
+    }
+  },
+  "unanswerable_detection": {
+    "tp": 581,
+    "fp": 839,
+    "fn": 804,
+    "tn": 2095,
+    "precision": 0.4091549295774648,
+    "recall": 0.41949458483754515,
+    "f1": 0.41426024955436724
+  }
+}

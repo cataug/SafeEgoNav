@@ -1,0 +1,338 @@
+image,gt,gt_name,pred,pred_name,confidence,uncertain,guidance
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-0.jpeg,3,blocked,3,blocked,0.4781854748725891,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-1.jpeg,3,blocked,3,blocked,0.5020243525505066,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-10.jpeg,3,blocked,3,blocked,0.4405900835990906,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-11.jpeg,3,blocked,3,blocked,0.43687382340431213,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-12.jpeg,3,blocked,3,blocked,0.4497620463371277,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-13.jpeg,3,blocked,3,blocked,0.437017560005188,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-14.jpeg,3,blocked,3,blocked,0.4411099851131439,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-15.jpeg,3,blocked,3,blocked,0.4492437541484833,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-16.jpeg,3,blocked,3,blocked,0.4539705216884613,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-17.jpeg,3,blocked,3,blocked,0.4743863046169281,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-18.jpeg,3,blocked,3,blocked,0.4743947684764862,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-19.jpeg,3,blocked,3,blocked,0.4442959427833557,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-2.jpeg,3,blocked,3,blocked,0.5075699090957642,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-20.jpeg,3,blocked,3,blocked,0.570533037185669,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-21.jpeg,3,blocked,3,blocked,0.5026083588600159,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-22.jpeg,3,blocked,3,blocked,0.5459759831428528,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-23.jpeg,3,blocked,3,blocked,0.5271530151367188,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-24.jpeg,3,blocked,3,blocked,0.4664437174797058,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-25.jpeg,3,blocked,3,blocked,0.5291931629180908,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-3.jpeg,3,blocked,3,blocked,0.45500436425209045,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-4.jpeg,3,blocked,3,blocked,0.5122736692428589,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-5.jpeg,3,blocked,3,blocked,0.5309332609176636,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-6.jpeg,3,blocked,3,blocked,0.5153607130050659,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-7.jpeg,3,blocked,3,blocked,0.4318658411502838,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-8.jpeg,3,blocked,3,blocked,0.4698973298072815,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-4-frame-9.jpeg,3,blocked,3,blocked,0.4579598903656006,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-0.jpeg,3,blocked,3,blocked,0.4454557001590729,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-1.jpeg,3,blocked,3,blocked,0.5278830528259277,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-10.jpeg,3,blocked,3,blocked,0.5447503924369812,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-11.jpeg,3,blocked,3,blocked,0.6307670474052429,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-12.jpeg,3,blocked,3,blocked,0.5378987789154053,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-13.jpeg,3,blocked,3,blocked,0.5144529938697815,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-2.jpeg,3,blocked,3,blocked,0.5052619576454163,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-3.jpeg,3,blocked,3,blocked,0.46087202429771423,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-4.jpeg,3,blocked,3,blocked,0.45926472544670105,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-5.jpeg,3,blocked,3,blocked,0.4905695617198944,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-6.jpeg,3,blocked,3,blocked,0.49340376257896423,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-7.jpeg,3,blocked,3,blocked,0.46623533964157104,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-8.jpeg,3,blocked,3,blocked,0.46350550651550293,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-1-segment-5-frame-9.jpeg,3,blocked,3,blocked,0.5074537396430969,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-0.jpeg,0,safe,3,blocked,0.4091393053531647,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-1.jpeg,0,safe,3,blocked,0.3574172854423523,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-10.jpeg,0,safe,3,blocked,0.4564605951309204,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-11.jpeg,0,safe,3,blocked,0.44254449009895325,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-12.jpeg,0,safe,3,blocked,0.46253883838653564,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-13.jpeg,0,safe,3,blocked,0.43334057927131653,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-14.jpeg,0,safe,3,blocked,0.4422287940979004,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-15.jpeg,0,safe,3,blocked,0.44434159994125366,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-16.jpeg,0,safe,3,blocked,0.43273448944091797,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-17.jpeg,0,safe,3,blocked,0.4589679539203644,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-18.jpeg,0,safe,3,blocked,0.460085391998291,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-19.jpeg,0,safe,3,blocked,0.45579543709754944,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-2.jpeg,0,safe,3,blocked,0.4635677933692932,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-20.jpeg,0,safe,3,blocked,0.5026293992996216,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-21.jpeg,0,safe,3,blocked,0.3941463530063629,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-3.jpeg,0,safe,3,blocked,0.42639660835266113,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-4.jpeg,0,safe,3,blocked,0.5714716911315918,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-5.jpeg,0,safe,3,blocked,0.4919525682926178,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-6.jpeg,0,safe,3,blocked,0.46663546562194824,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-7.jpeg,0,safe,3,blocked,0.47875481843948364,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-8.jpeg,0,safe,3,blocked,0.4713311791419983,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-12-segment-3-frame-9.jpeg,0,safe,3,blocked,0.4427826702594757,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-0.jpeg,0,safe,3,blocked,0.5511770844459534,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-1.jpeg,0,safe,3,blocked,0.5866094827651978,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-10.jpeg,0,safe,3,blocked,0.504641592502594,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-11.jpeg,0,safe,3,blocked,0.5093496441841125,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-12.jpeg,0,safe,3,blocked,0.50860995054245,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-13.jpeg,0,safe,3,blocked,0.5135295987129211,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-14.jpeg,0,safe,3,blocked,0.5096109509468079,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-15.jpeg,0,safe,3,blocked,0.5146405100822449,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-16.jpeg,0,safe,3,blocked,0.5142729878425598,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-2.jpeg,0,safe,3,blocked,0.549294114112854,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-3.jpeg,0,safe,3,blocked,0.5731728076934814,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-4.jpeg,0,safe,3,blocked,0.44356101751327515,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-5.jpeg,0,safe,3,blocked,0.5679681301116943,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-6.jpeg,0,safe,3,blocked,0.4866037666797638,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-7.jpeg,0,safe,3,blocked,0.49518078565597534,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-8.jpeg,0,safe,3,blocked,0.4837076961994171,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-1-frame-9.jpeg,0,safe,3,blocked,0.48448070883750916,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-0.jpeg,3,blocked,3,blocked,0.4730249345302582,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-1.jpeg,3,blocked,3,blocked,0.4653666019439697,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-10.jpeg,3,blocked,3,blocked,0.5057682991027832,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-11.jpeg,3,blocked,3,blocked,0.47601625323295593,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-12.jpeg,3,blocked,3,blocked,0.45781078934669495,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-13.jpeg,3,blocked,3,blocked,0.5415646433830261,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-14.jpeg,3,blocked,3,blocked,0.5170024037361145,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-15.jpeg,3,blocked,3,blocked,0.49254679679870605,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-16.jpeg,3,blocked,3,blocked,0.5007075071334839,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-17.jpeg,3,blocked,3,blocked,0.5134023427963257,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-18.jpeg,3,blocked,3,blocked,0.5229070782661438,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-19.jpeg,3,blocked,3,blocked,0.48879608511924744,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-2.jpeg,3,blocked,3,blocked,0.42930614948272705,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-20.jpeg,3,blocked,3,blocked,0.45763829350471497,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-21.jpeg,3,blocked,3,blocked,0.4553278982639313,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-22.jpeg,3,blocked,3,blocked,0.47324925661087036,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-23.jpeg,3,blocked,3,blocked,0.46764397621154785,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-24.jpeg,3,blocked,3,blocked,0.4825296998023987,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-25.jpeg,3,blocked,3,blocked,0.5306130647659302,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-26.jpeg,3,blocked,3,blocked,0.6092919111251831,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-3.jpeg,3,blocked,3,blocked,0.4824831187725067,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-4.jpeg,3,blocked,3,blocked,0.5526893734931946,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-5.jpeg,3,blocked,3,blocked,0.5330091714859009,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-6.jpeg,3,blocked,3,blocked,0.6445039510726929,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-7.jpeg,3,blocked,3,blocked,0.4470195174217224,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-8.jpeg,3,blocked,3,blocked,0.45839226245880127,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-13-segment-2-frame-9.jpeg,3,blocked,3,blocked,0.5154589414596558,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-0.jpeg,0,safe,3,blocked,0.4901691675186157,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-1.jpeg,0,safe,3,blocked,0.5088567733764648,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-10.jpeg,0,safe,3,blocked,0.5164474248886108,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-11.jpeg,0,safe,3,blocked,0.4816789925098419,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-12.jpeg,0,safe,3,blocked,0.4705936312675476,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-13.jpeg,0,safe,3,blocked,0.47382354736328125,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-14.jpeg,0,safe,3,blocked,0.5469042062759399,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-15.jpeg,0,safe,3,blocked,0.4862508475780487,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-16.jpeg,0,safe,3,blocked,0.5045300722122192,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-17.jpeg,0,safe,3,blocked,0.47429224848747253,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-18.jpeg,0,safe,3,blocked,0.5014113187789917,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-19.jpeg,0,safe,3,blocked,0.520664393901825,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-2.jpeg,0,safe,3,blocked,0.4935046136379242,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-20.jpeg,0,safe,3,blocked,0.489082396030426,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-21.jpeg,0,safe,3,blocked,0.5432761311531067,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-22.jpeg,0,safe,3,blocked,0.5039435625076294,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-23.jpeg,0,safe,3,blocked,0.5429860353469849,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-24.jpeg,0,safe,3,blocked,0.5806507468223572,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-25.jpeg,0,safe,3,blocked,0.6070195436477661,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-26.jpeg,0,safe,3,blocked,0.47429224848747253,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-27.jpeg,0,safe,3,blocked,0.5014113187789917,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-28.jpeg,0,safe,3,blocked,0.520664393901825,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-29.jpeg,0,safe,3,blocked,0.489082396030426,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-3.jpeg,0,safe,3,blocked,0.5092787146568298,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-30.jpeg,0,safe,3,blocked,0.5432761311531067,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-31.jpeg,0,safe,3,blocked,0.5039435625076294,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-32.jpeg,0,safe,3,blocked,0.5429860353469849,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-33.jpeg,0,safe,3,blocked,0.5806507468223572,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-34.jpeg,0,safe,3,blocked,0.6336548924446106,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-35.jpeg,0,safe,3,blocked,0.559052050113678,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-36.jpeg,0,safe,3,blocked,0.5423954725265503,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-4.jpeg,0,safe,3,blocked,0.568515956401825,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-5.jpeg,0,safe,3,blocked,0.48991382122039795,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-6.jpeg,0,safe,3,blocked,0.4997321665287018,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-7.jpeg,0,safe,3,blocked,0.5519694685935974,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-8.jpeg,0,safe,3,blocked,0.5125694870948792,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-14-segment-2-frame-9.jpeg,0,safe,3,blocked,0.5263355374336243,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-17-segment-1-frame-0.jpeg,3,blocked,3,blocked,0.5334751605987549,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-17-segment-1-frame-1.jpeg,3,blocked,3,blocked,0.4721437394618988,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-17-segment-1-frame-10.jpeg,3,blocked,3,blocked,0.4874008297920227,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-17-segment-1-frame-2.jpeg,3,blocked,3,blocked,0.4745336174964905,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-17-segment-1-frame-3.jpeg,3,blocked,3,blocked,0.46265387535095215,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-17-segment-1-frame-4.jpeg,3,blocked,3,blocked,0.4922401010990143,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-17-segment-1-frame-5.jpeg,3,blocked,3,blocked,0.46433311700820923,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-17-segment-1-frame-6.jpeg,3,blocked,3,blocked,0.4453870356082916,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-17-segment-1-frame-7.jpeg,3,blocked,3,blocked,0.4881361424922943,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-17-segment-1-frame-8.jpeg,3,blocked,3,blocked,0.48146548867225647,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-17-segment-1-frame-9.jpeg,3,blocked,3,blocked,0.5496603846549988,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-0.jpeg,3,blocked,3,blocked,0.5389035940170288,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-1.jpeg,3,blocked,3,blocked,0.4582054913043976,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-10.jpeg,3,blocked,3,blocked,0.5763863325119019,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-11.jpeg,3,blocked,3,blocked,0.5634616613388062,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-12.jpeg,3,blocked,3,blocked,0.4792846739292145,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-13.jpeg,3,blocked,3,blocked,0.4969594478607178,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-14.jpeg,3,blocked,3,blocked,0.5202166438102722,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-15.jpeg,3,blocked,3,blocked,0.4715740382671356,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-16.jpeg,3,blocked,3,blocked,0.39930686354637146,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-17.jpeg,3,blocked,3,blocked,0.5510350465774536,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-18.jpeg,3,blocked,3,blocked,0.48257917165756226,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-19.jpeg,3,blocked,3,blocked,0.44310787320137024,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-2.jpeg,3,blocked,3,blocked,0.4651671051979065,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-20.jpeg,3,blocked,3,blocked,0.5029990077018738,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-3.jpeg,3,blocked,3,blocked,0.5270770788192749,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-4.jpeg,3,blocked,3,blocked,0.4978014826774597,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-5.jpeg,3,blocked,3,blocked,0.49324917793273926,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-6.jpeg,3,blocked,3,blocked,0.40177395939826965,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-7.jpeg,3,blocked,3,blocked,0.4765297770500183,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-8.jpeg,3,blocked,3,blocked,0.4913569390773773,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-1-frame-9.jpeg,3,blocked,3,blocked,0.47294604778289795,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-5-frame-0.jpeg,0,safe,3,blocked,0.5254488587379456,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-5-frame-1.jpeg,0,safe,3,blocked,0.5967425107955933,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-5-frame-2.jpeg,0,safe,3,blocked,0.4925260543823242,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-5-frame-3.jpeg,0,safe,3,blocked,0.5623480081558228,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-5-frame-4.jpeg,0,safe,3,blocked,0.6046847701072693,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-5-frame-5.jpeg,0,safe,3,blocked,0.4880997836589813,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-5-frame-6.jpeg,0,safe,3,blocked,0.4480263590812683,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-5-frame-7.jpeg,0,safe,3,blocked,0.535179615020752,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-5-frame-8.jpeg,0,safe,3,blocked,0.5057520270347595,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-18-segment-5-frame-9.jpeg,0,safe,3,blocked,0.500439465045929,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-21-segment-6-frame-0.jpeg,0,safe,3,blocked,0.4895211160182953,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-21-segment-6-frame-1.jpeg,0,safe,3,blocked,0.48924270272254944,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-21-segment-6-frame-2.jpeg,0,safe,3,blocked,0.42570075392723083,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-21-segment-6-frame-3.jpeg,0,safe,3,blocked,0.42233577370643616,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-21-segment-6-frame-4.jpeg,0,safe,3,blocked,0.4928148686885834,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-0.jpeg,0,safe,3,blocked,0.48680543899536133,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-1.jpeg,0,safe,3,blocked,0.4597194790840149,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-10.jpeg,0,safe,3,blocked,0.5184910893440247,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-11.jpeg,0,safe,3,blocked,0.5666255950927734,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-12.jpeg,0,safe,3,blocked,0.49280479550361633,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-13.jpeg,0,safe,3,blocked,0.439548522233963,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-14.jpeg,0,safe,3,blocked,0.48632392287254333,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-15.jpeg,0,safe,3,blocked,0.5087518095970154,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-16.jpeg,0,safe,3,blocked,0.4479139745235443,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-17.jpeg,0,safe,3,blocked,0.4291345179080963,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-18.jpeg,0,safe,3,blocked,0.47001543641090393,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-19.jpeg,0,safe,3,blocked,0.45953884720802307,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-2.jpeg,0,safe,3,blocked,0.5800400376319885,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-20.jpeg,0,safe,3,blocked,0.5165339112281799,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-21.jpeg,0,safe,3,blocked,0.485230416059494,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-22.jpeg,0,safe,3,blocked,0.4927937388420105,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-23.jpeg,0,safe,3,blocked,0.4492568373680115,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-24.jpeg,0,safe,3,blocked,0.49204322695732117,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-25.jpeg,0,safe,3,blocked,0.449951708316803,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-26.jpeg,0,safe,3,blocked,0.5403502583503723,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-27.jpeg,0,safe,3,blocked,0.5353402495384216,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-28.jpeg,0,safe,3,blocked,0.5344521403312683,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-29.jpeg,0,safe,3,blocked,0.6041234135627747,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-3.jpeg,0,safe,3,blocked,0.5353342294692993,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-30.jpeg,0,safe,3,blocked,0.5252108573913574,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-31.jpeg,0,safe,3,blocked,0.4481092095375061,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-32.jpeg,0,safe,3,blocked,0.4662269651889801,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-33.jpeg,0,safe,3,blocked,0.5960139632225037,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-34.jpeg,0,safe,3,blocked,0.4716903269290924,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-35.jpeg,0,safe,3,blocked,0.47712409496307373,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-36.jpeg,0,safe,3,blocked,0.5274302959442139,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-37.jpeg,0,safe,3,blocked,0.5274302959442139,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-38.jpeg,0,safe,3,blocked,0.5346460938453674,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-39.jpeg,0,safe,3,blocked,0.497619092464447,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-4.jpeg,0,safe,3,blocked,0.5330923795700073,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-40.jpeg,0,safe,3,blocked,0.4695785641670227,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-41.jpeg,0,safe,3,blocked,0.6282938122749329,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-42.jpeg,0,safe,3,blocked,0.5057370066642761,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-43.jpeg,0,safe,3,blocked,0.5312071442604065,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-44.jpeg,0,safe,3,blocked,0.5254956483840942,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-45.jpeg,0,safe,3,blocked,0.4803520143032074,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-46.jpeg,0,safe,3,blocked,0.5455243587493896,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-47.jpeg,0,safe,3,blocked,0.4438619911670685,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-48.jpeg,0,safe,3,blocked,0.5353114008903503,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-49.jpeg,0,safe,3,blocked,0.4865882396697998,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-5.jpeg,0,safe,3,blocked,0.6162035465240479,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-50.jpeg,0,safe,3,blocked,0.5338431596755981,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-51.jpeg,0,safe,3,blocked,0.5144820213317871,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-52.jpeg,0,safe,3,blocked,0.5246891975402832,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-53.jpeg,0,safe,3,blocked,0.45560815930366516,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-54.jpeg,0,safe,3,blocked,0.5253050327301025,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-55.jpeg,0,safe,3,blocked,0.4876408278942108,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-56.jpeg,0,safe,3,blocked,0.5283229947090149,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-57.jpeg,0,safe,3,blocked,0.5599005222320557,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-58.jpeg,0,safe,3,blocked,0.4791296124458313,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-59.jpeg,0,safe,3,blocked,0.5599005222320557,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-6.jpeg,0,safe,3,blocked,0.44344478845596313,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-60.jpeg,0,safe,3,blocked,0.4791296124458313,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-61.jpeg,0,safe,3,blocked,0.556437075138092,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-62.jpeg,0,safe,3,blocked,0.5678699016571045,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-63.jpeg,0,safe,3,blocked,0.5760921239852905,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-64.jpeg,0,safe,3,blocked,0.5321661829948425,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-65.jpeg,0,safe,3,blocked,0.550292432308197,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-66.jpeg,0,safe,3,blocked,0.47976672649383545,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-67.jpeg,0,safe,3,blocked,0.4808216094970703,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-68.jpeg,0,safe,3,blocked,0.5041972398757935,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-69.jpeg,0,safe,3,blocked,0.5249070525169373,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-7.jpeg,0,safe,3,blocked,0.49243056774139404,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-70.jpeg,0,safe,3,blocked,0.5124476552009583,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-71.jpeg,0,safe,3,blocked,0.48638758063316345,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-72.jpeg,0,safe,3,blocked,0.4732316732406616,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-73.jpeg,0,safe,3,blocked,0.526511013507843,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-74.jpeg,0,safe,3,blocked,0.46089327335357666,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-75.jpeg,0,safe,3,blocked,0.4879569113254547,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-76.jpeg,0,safe,3,blocked,0.5439503192901611,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-77.jpeg,0,safe,3,blocked,0.4792328178882599,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-78.jpeg,0,safe,3,blocked,0.5409435629844666,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-79.jpeg,0,safe,3,blocked,0.6068243980407715,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-8.jpeg,0,safe,3,blocked,0.46126019954681396,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-80.jpeg,0,safe,3,blocked,0.6264498233795166,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-81.jpeg,0,safe,3,blocked,0.5724503397941589,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-82.jpeg,0,safe,3,blocked,0.5585636496543884,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-5-segment-2-frame-9.jpeg,0,safe,3,blocked,0.48953431844711304,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-0.jpeg,3,blocked,3,blocked,0.41826725006103516,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-1.jpeg,3,blocked,3,blocked,0.3290335536003113,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-10.jpeg,3,blocked,3,blocked,0.45073533058166504,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-11.jpeg,3,blocked,3,blocked,0.49593061208724976,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-12.jpeg,3,blocked,3,blocked,0.4520144462585449,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-13.jpeg,3,blocked,3,blocked,0.43461528420448303,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-14.jpeg,3,blocked,3,blocked,0.42843303084373474,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-15.jpeg,3,blocked,3,blocked,0.4154086112976074,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-16.jpeg,3,blocked,3,blocked,0.4374276101589203,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-17.jpeg,3,blocked,3,blocked,0.5287297964096069,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-18.jpeg,3,blocked,3,blocked,0.5423367619514465,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-19.jpeg,3,blocked,3,blocked,0.4841902256011963,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-2.jpeg,3,blocked,3,blocked,0.4763956069946289,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-20.jpeg,3,blocked,3,blocked,0.4687916338443756,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-21.jpeg,3,blocked,3,blocked,0.425780326128006,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-22.jpeg,3,blocked,3,blocked,0.44704365730285645,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-23.jpeg,3,blocked,3,blocked,0.5123540163040161,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-24.jpeg,3,blocked,3,blocked,0.49539002776145935,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-25.jpeg,3,blocked,3,blocked,0.4755421280860901,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-26.jpeg,3,blocked,3,blocked,0.47434931993484497,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-27.jpeg,3,blocked,3,blocked,0.4416838586330414,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-28.jpeg,3,blocked,3,blocked,0.45458871126174927,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-29.jpeg,3,blocked,3,blocked,0.5073586702346802,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-3.jpeg,3,blocked,3,blocked,0.35746705532073975,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-30.jpeg,3,blocked,3,blocked,0.48839324712753296,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-31.jpeg,3,blocked,3,blocked,0.4948107600212097,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-32.jpeg,3,blocked,3,blocked,0.5439056754112244,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-33.jpeg,3,blocked,3,blocked,0.4338991045951843,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-4.jpeg,3,blocked,3,blocked,0.423293799161911,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-5.jpeg,3,blocked,3,blocked,0.35212743282318115,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-6.jpeg,3,blocked,3,blocked,0.4283808171749115,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-7.jpeg,3,blocked,3,blocked,0.4636360704898834,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-8.jpeg,3,blocked,3,blocked,0.44072574377059937,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-2-frame-9.jpeg,3,blocked,3,blocked,0.3583846986293793,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-0.jpeg,0,safe,3,blocked,0.3915073573589325,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-1.jpeg,0,safe,3,blocked,0.4112182855606079,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-10.jpeg,0,safe,3,blocked,0.4145240783691406,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-11.jpeg,0,safe,3,blocked,0.4172193109989166,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-12.jpeg,0,safe,3,blocked,0.3721415102481842,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-13.jpeg,0,safe,3,blocked,0.4701159596443176,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-14.jpeg,0,safe,3,blocked,0.4936491847038269,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-15.jpeg,0,safe,3,blocked,0.4059309661388397,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-16.jpeg,0,safe,3,blocked,0.4333195984363556,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-17.jpeg,0,safe,3,blocked,0.4849897623062134,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-18.jpeg,0,safe,3,blocked,0.48106569051742554,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-19.jpeg,0,safe,3,blocked,0.494888573884964,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-2.jpeg,0,safe,3,blocked,0.435288667678833,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-20.jpeg,0,safe,3,blocked,0.48830628395080566,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-21.jpeg,0,safe,3,blocked,0.43571341037750244,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-22.jpeg,0,safe,3,blocked,0.44225016236305237,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-23.jpeg,0,safe,3,blocked,0.41624578833580017,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-24.jpeg,0,safe,3,blocked,0.5542468428611755,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-25.jpeg,0,safe,3,blocked,0.559065043926239,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-26.jpeg,0,safe,3,blocked,0.5531283617019653,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-27.jpeg,0,safe,3,blocked,0.6763576865196228,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-28.jpeg,0,safe,3,blocked,0.5283231735229492,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-29.jpeg,0,safe,3,blocked,0.42334678769111633,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-3.jpeg,0,safe,3,blocked,0.425936758518219,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-4.jpeg,0,safe,3,blocked,0.42730486392974854,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-5.jpeg,0,safe,3,blocked,0.4306982457637787,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-6.jpeg,0,safe,3,blocked,0.4353559911251068,1,Uncertain scene. Please slow down and verify before moving.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-7.jpeg,0,safe,3,blocked,0.5633541941642761,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-8.jpeg,0,safe,3,blocked,0.4942726790904999,0,Stop: the path appears blocked.
+/home/tahiti/ACVR/BLV-Road-Nav-Accessibility/Video Frames/video-9-segment-3-frame-9.jpeg,0,safe,3,blocked,0.4030921459197998,1,Uncertain scene. Please slow down and verify before moving.

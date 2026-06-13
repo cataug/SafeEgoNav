@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-06-13 06:35:43",
+  "viz_root": "/home/tahiti/ACVR/VizWiz_val",
+  "image_root": "/home/tahiti/ACVR/VizWiz_val/images/val",
+  "annotation_json": "/home/tahiti/ACVR/VizWiz_val/annotations/val.json",
+  "n_images_with_annotations": 4319,
+  "missing_annotations": 3431,
+  "question_type_counts": {
+    "other": 1834,
+    "ocr_reading": 941,
+    "generic_visual": 1309,
+    "navigation_proxy": 235
+  },
+  "gt_unanswerable_rate": 0.3206760824264876,
+  "answerability_counts": {
+    "0": 1385,
+    "1": 2934
+  }
+}

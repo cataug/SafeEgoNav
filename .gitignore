@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+mamba_acvr/
+conda/
+*.egg-info/
+
+# Datasets
+BLV-Road-Nav-Accessibility/
+VizWiz_val/
+data/
+datasets/
+raw_data/
+images/
+Video Frames/
+Ground Truth Annotation/
+
+# HuggingFace / model caches
+hf_cache/
+.cache/
+transformers/
+hub/
+
+# Experiments and checkpoints
+EXPERIMENTS*/
+runs/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+
+# Large archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

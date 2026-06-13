@@ -1,0 +1,17 @@
+{
+  "method": "SafeEgoNav-V2",
+  "selected_variant": "tiny",
+  "selected_seed": 43,
+  "weights": "/home/tahiti/ACVR/EXPERIMENTS_WEAK_V2/tiny_seed43/best.pt",
+  "thresholds": {
+    "hazard_thr": 0.25,
+    "blocked_thr": 0.2
+  },
+  "accuracy": 0.39465875370919884,
+  "macro_f1": 0.14148936170212767,
+  "unsafe_miss": 0.0,
+  "false_safe": 0.0,
+  "unsafe_advice_rate": 0.0,
+  "abstain_rate": 0.20771513353115728,
+  "n_eval": 337
+}

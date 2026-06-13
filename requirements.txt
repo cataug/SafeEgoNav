@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers==4.44.2
+accelerate
+safetensors
+sentencepiece
+protobuf
+pandas
+numpy
+matplotlib
+Pillow
+tqdm
+scikit-learn

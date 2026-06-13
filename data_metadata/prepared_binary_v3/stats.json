@@ -1,0 +1,44 @@
+{
+  "created_at": "2026-06-13 06:31:48",
+  "source_manifest": "/home/tahiti/ACVR/prepared_weak/manifest.json",
+  "n_total": 1795,
+  "splits": {
+    "test": {
+      "n": 337,
+      "old_label_counts": {
+        "blocked": 133,
+        "safe": 204
+      },
+      "binary_label_counts": {
+        "unsafe": 133,
+        "non_critical": 204
+      }
+    },
+    "train": {
+      "n": 1118,
+      "old_label_counts": {
+        "safe": 551,
+        "blocked": 567
+      },
+      "binary_label_counts": {
+        "non_critical": 551,
+        "unsafe": 567
+      }
+    },
+    "val": {
+      "n": 340,
+      "old_label_counts": {
+        "safe": 311,
+        "blocked": 29
+      },
+      "binary_label_counts": {
+        "non_critical": 311,
+        "unsafe": 29
+      }
+    }
+  },
+  "mapping": {
+    "non_critical": "safe + caution",
+    "unsafe": "hazard + blocked"
+  }
+}
