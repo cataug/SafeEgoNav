@@ -431,23 +431,3 @@ Unsafe miss reduction:
 This reduction comes with more conservative warnings, which is a meaningful and explicit trade-off in assistive navigation.
 
 
----
-
-## License
-
-License information is not specified yet.
-
-````
-
-Quick start
-
-```bash id="snllxv"
-cd ~/SafeEgoNav_repo
-nano README.md
-# вставить текст, сохранить
-git add README.md
-git commit -m "Add README"
-git push
-````
-
-[1]: https://github.com/cataug/SafeEgoNav/tree/main "GitHub - cataug/SafeEgoNav · GitHub"
