@@ -1,0 +1,103 @@
+================================================================================
+[RUN JOB] B3_frozen_efficientnet_b0_seed43
+device=cuda:0
+job={"prefix": "B3_frozen_efficientnet_b0", "group": "baseline", "method": "Frozen EfficientNet-B0 + linear", "model": "efficientnet_b0", "freeze_backbone": true, "loss": "ce", "balanced_sampler": true, "calibration": "none", "mode": "balanced", "abstention": false, "seed": 43, "kind": "neural", "job_id": "B3_frozen_efficientnet_b0_seed43"}
+train=1118 val=340 test=337
+train_binary_counts={0: 551, 1: 567}
+class_weights=[1.0143112701252237, 0.9856887298747764]
+================================================================================
+[B3_frozen_efficientnet_b0_seed43] ep=001 loss=0.6849 score=0.2178 bal_acc=0.2892 mf1=0.3090 unsafe_rec=0.1379 unsafe_miss=0.8621 auprc=0.0558 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=002 loss=0.6526 score=0.2310 bal_acc=0.3271 mf1=0.3625 unsafe_rec=0.0690 unsafe_miss=0.9310 auprc=0.0550 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=003 loss=0.6195 score=0.2159 bal_acc=0.2860 mf1=0.3058 unsafe_rec=0.1379 unsafe_miss=0.8621 auprc=0.0560 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=004 loss=0.5955 score=0.2668 bal_acc=0.3728 mf1=0.3858 unsafe_rec=0.1379 unsafe_miss=0.8621 auprc=0.0597 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=005 loss=0.5684 score=0.2982 bal_acc=0.3862 mf1=0.3333 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.0614 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=006 loss=0.5480 score=0.3042 bal_acc=0.3906 mf1=0.3240 unsafe_rec=0.3793 unsafe_miss=0.6207 auprc=0.0631 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=007 loss=0.5338 score=0.2852 bal_acc=0.3880 mf1=0.3819 unsafe_rec=0.2069 unsafe_miss=0.7931 auprc=0.0635 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=008 loss=0.5174 score=0.3144 bal_acc=0.4067 mf1=0.3419 unsafe_rec=0.3793 unsafe_miss=0.6207 auprc=0.0636 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=009 loss=0.5051 score=0.3186 bal_acc=0.4131 mf1=0.3489 unsafe_rec=0.3793 unsafe_miss=0.6207 auprc=0.0642 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=010 loss=0.5000 score=0.3182 bal_acc=0.4131 mf1=0.3489 unsafe_rec=0.3793 unsafe_miss=0.6207 auprc=0.0623 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=011 loss=0.4838 score=0.3282 bal_acc=0.4329 mf1=0.3825 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.0683 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=012 loss=0.4729 score=0.3392 bal_acc=0.4400 mf1=0.3645 unsafe_rec=0.4138 unsafe_miss=0.5862 auprc=0.0679 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=013 loss=0.4686 score=0.3747 bal_acc=0.4821 mf1=0.3690 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0682 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=014 loss=0.4510 score=0.3485 bal_acc=0.4545 mf1=0.3801 unsafe_rec=0.4138 unsafe_miss=0.5862 auprc=0.0695 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=015 loss=0.4659 score=0.3494 bal_acc=0.4614 mf1=0.3998 unsafe_rec=0.3793 unsafe_miss=0.6207 auprc=0.0698 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=016 loss=0.4547 score=0.3838 bal_acc=0.4950 mf1=0.3836 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0728 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=017 loss=0.4540 score=0.3950 bal_acc=0.5090 mf1=0.3850 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0700 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=018 loss=0.4445 score=0.4004 bal_acc=0.5207 mf1=0.4121 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0747 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=019 loss=0.4351 score=0.4233 bal_acc=0.5524 mf1=0.4337 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0737 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=020 loss=0.4430 score=0.4043 bal_acc=0.5324 mf1=0.4379 unsafe_rec=0.4828 unsafe_miss=0.5172 auprc=0.0736 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=021 loss=0.4477 score=0.4243 bal_acc=0.5540 mf1=0.4355 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0735 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=022 loss=0.4401 score=0.4091 bal_acc=0.5351 mf1=0.4280 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0730 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=023 loss=0.4520 score=0.3705 bal_acc=0.4830 mf1=0.3976 unsafe_rec=0.4483 unsafe_miss=0.5517 auprc=0.0749 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=024 loss=0.4393 score=0.4070 bal_acc=0.5319 mf1=0.4245 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0723 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=025 loss=0.4410 score=0.4074 bal_acc=0.5267 mf1=0.4050 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0754 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=026 loss=0.4121 score=0.4096 bal_acc=0.5299 mf1=0.4086 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0762 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=027 loss=0.4377 score=0.3588 bal_acc=0.4758 mf1=0.4147 unsafe_rec=0.3793 unsafe_miss=0.6207 auprc=0.0726 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=028 loss=0.4373 score=0.3939 bal_acc=0.5110 mf1=0.4015 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0725 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=029 loss=0.4425 score=0.3565 bal_acc=0.4673 mf1=0.3938 unsafe_rec=0.4138 unsafe_miss=0.5862 auprc=0.0698 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed43] ep=030 loss=0.4583 score=0.3967 bal_acc=0.5106 mf1=0.3868 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0731 thr=0.5 abs=0.0000
+/home/tahiti/ACVR/acvr_binary_v3_pipeline.py:1027: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(best_path, map_location=device)
+================================================================================
+[JOB DONE]
+{
+  "job_id": "B3_frozen_efficientnet_b0_seed43",
+  "group": "baseline",
+  "method": "Frozen EfficientNet-B0 + linear",
+  "kind": "neural",
+  "seed": 43,
+  "model": "efficientnet_b0",
+  "freeze_backbone": true,
+  "loss": "ce",
+  "balanced_sampler": true,
+  "calibration": "none",
+  "mode": "balanced",
+  "abstention": false,
+  "threshold": 0.5,
+  "abstain_margin": 0.0,
+  "abstain_rate": 0.0,
+  "best_epoch": 21,
+  "best_val_score": 0.4242636773693664,
+  "val_metrics_at_final_threshold": {
+    "n": 340,
+    "tp": 16,
+    "tn": 173,
+    "fp": 138,
+    "fn": 13,
+    "accuracy": 0.5558823529411765,
+    "balanced_accuracy": 0.5539971171970285,
+    "macro_f1": 0.4355202251761937,
+    "unsafe_precision": 0.1038961038961039,
+    "unsafe_recall": 0.5517241379310345,
+    "unsafe_miss": 0.4482758620689655,
+    "false_alarm": 0.4437299035369775,
+    "safe_recall": 0.5562700964630225,
+    "unsafe_f1": 0.17486338797814208,
+    "safe_f1": 0.6961770623742454,
+    "auprc_unsafe": 0.0734705461538806
+  },
+  "test_metrics": {
+    "n": 337,
+    "tp": 47,
+    "tn": 155,
+    "fp": 49,
+    "fn": 86,
+    "accuracy": 0.599406528189911,
+    "balanced_accuracy": 0.5565936901076219,
+    "macro_f1": 0.5535547814140622,
+    "unsafe_precision": 0.4895833333333333,
+    "unsafe_recall": 0.3533834586466165,
+    "unsafe_miss": 0.6466165413533834,
+    "false_alarm": 0.24019607843137256,
+    "safe_recall": 0.7598039215686274,
+    "unsafe_f1": 0.4104803493449782,
+    "safe_f1": 0.6966292134831462,
+    "auprc_unsafe": 0.4823373095663949
+  },
+  "n_train": 1118,
+  "n_val": 340,
+  "n_test": 337,
+  "weights": "/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B3_frozen_efficientnet_b0_seed43/best.pt",
+  "created_at": "2026-06-13 06:44:16"
+}
+================================================================================

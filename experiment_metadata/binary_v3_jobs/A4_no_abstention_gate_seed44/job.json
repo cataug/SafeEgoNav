@@ -1,0 +1,15 @@
+{
+  "prefix": "A4_no_abstention_gate",
+  "group": "ablation",
+  "method": "w/o abstention gate",
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "focal",
+  "balanced_sampler": true,
+  "calibration": "balanced",
+  "mode": "balanced",
+  "abstention": false,
+  "seed": 44,
+  "kind": "neural",
+  "job_id": "A4_no_abstention_gate_seed44"
+}

@@ -1,0 +1,103 @@
+================================================================================
+[RUN JOB] A1_no_focal_loss_seed44
+device=cuda:0
+job={"prefix": "A1_no_focal_loss", "group": "ablation", "method": "w/o focal loss", "model": "resnet18", "freeze_backbone": false, "loss": "ce", "balanced_sampler": true, "calibration": "balanced", "mode": "balanced", "abstention": true, "seed": 44, "kind": "neural", "job_id": "A1_no_focal_loss_seed44"}
+train=1118 val=340 test=337
+train_binary_counts={0: 551, 1: 567}
+class_weights=[1.0143112701252237, 0.9856887298747764]
+================================================================================
+[A1_no_focal_loss_seed44] ep=001 loss=0.2968 score=0.3778 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0568 thr=0.05 abs=0.1941
+[A1_no_focal_loss_seed44] ep=002 loss=0.0807 score=0.3952 bal_acc=0.4965 mf1=0.1646 unsafe_rec=0.8966 unsafe_miss=0.1034 auprc=0.0544 thr=0.125 abs=0.0000
+[A1_no_focal_loss_seed44] ep=003 loss=0.0766 score=0.3624 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0667 thr=0.05 abs=0.4118
+[A1_no_focal_loss_seed44] ep=004 loss=0.0503 score=0.3425 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0614 thr=0.05 abs=0.6471
+[A1_no_focal_loss_seed44] ep=005 loss=0.0845 score=0.4918 bal_acc=0.6431 mf1=0.5105 unsafe_rec=0.6207 unsafe_miss=0.3793 auprc=0.1159 thr=0.05 abs=0.0529
+[A1_no_focal_loss_seed44] ep=006 loss=0.0558 score=0.3788 bal_acc=0.4938 mf1=0.3961 unsafe_rec=0.4828 unsafe_miss=0.5172 auprc=0.0668 thr=0.6 abs=0.0000
+[A1_no_focal_loss_seed44] ep=007 loss=0.0382 score=0.5138 bal_acc=0.6440 mf1=0.3673 unsafe_rec=0.9310 unsafe_miss=0.0690 auprc=0.0934 thr=0.175 abs=0.0000
+[A1_no_focal_loss_seed44] ep=008 loss=0.0183 score=0.3700 bal_acc=0.4841 mf1=0.3855 unsafe_rec=0.4828 unsafe_miss=0.5172 auprc=0.0790 thr=0.05 abs=0.0647
+[A1_no_focal_loss_seed44] ep=009 loss=0.0213 score=0.4479 bal_acc=0.5728 mf1=0.4430 unsafe_rec=0.5862 unsafe_miss=0.4138 auprc=0.1163 thr=0.375 abs=0.0000
+[A1_no_focal_loss_seed44] ep=010 loss=0.0211 score=0.3434 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0682 thr=0.05 abs=0.6529
+[A1_no_focal_loss_seed44] ep=011 loss=0.0138 score=0.3888 bal_acc=0.5451 mf1=0.5265 unsafe_rec=0.2414 unsafe_miss=0.7586 auprc=0.0932 thr=0.9 abs=0.0000
+[A1_no_focal_loss_seed44] ep=012 loss=0.0111 score=0.5324 bal_acc=0.6634 mf1=0.4604 unsafe_rec=0.7931 unsafe_miss=0.2069 auprc=0.1626 thr=0.15 abs=0.0000
+[A1_no_focal_loss_seed44] ep=013 loss=0.0018 score=0.4196 bal_acc=0.5501 mf1=0.4571 unsafe_rec=0.4828 unsafe_miss=0.5172 auprc=0.0954 thr=0.125 abs=0.0000
+[A1_no_focal_loss_seed44] ep=014 loss=0.0028 score=0.4021 bal_acc=0.5243 mf1=0.4292 unsafe_rec=0.4828 unsafe_miss=0.5172 auprc=0.0877 thr=0.15 abs=0.0000
+[A1_no_focal_loss_seed44] ep=015 loss=0.0006 score=0.5051 bal_acc=0.6471 mf1=0.4864 unsafe_rec=0.6897 unsafe_miss=0.3103 auprc=0.1198 thr=0.075 abs=0.0000
+[A1_no_focal_loss_seed44] ep=016 loss=0.0029 score=0.4416 bal_acc=0.5607 mf1=0.3999 unsafe_rec=0.6552 unsafe_miss=0.3448 auprc=0.0960 thr=0.05 abs=0.0000
+[A1_no_focal_loss_seed44] ep=017 loss=0.0013 score=0.4612 bal_acc=0.5883 mf1=0.3850 unsafe_rec=0.7586 unsafe_miss=0.2414 auprc=0.0908 thr=0.05 abs=0.0588
+[A1_no_focal_loss_seed44] ep=018 loss=0.0003 score=0.4591 bal_acc=0.5888 mf1=0.4020 unsafe_rec=0.7241 unsafe_miss=0.2759 auprc=0.0937 thr=0.05 abs=0.0676
+[A1_no_focal_loss_seed44] ep=019 loss=0.0004 score=0.4262 bal_acc=0.5451 mf1=0.3969 unsafe_rec=0.6207 unsafe_miss=0.3793 auprc=0.0824 thr=0.05 abs=0.0000
+[A1_no_focal_loss_seed44] ep=020 loss=0.0006 score=0.4899 bal_acc=0.6265 mf1=0.4154 unsafe_rec=0.7931 unsafe_miss=0.2069 auprc=0.0915 thr=0.05 abs=0.0471
+[A1_no_focal_loss_seed44] ep=021 loss=0.0005 score=0.4472 bal_acc=0.5720 mf1=0.4131 unsafe_rec=0.6552 unsafe_miss=0.3448 auprc=0.0875 thr=0.05 abs=0.0000
+[A1_no_focal_loss_seed44] ep=022 loss=0.0006 score=0.4924 bal_acc=0.6265 mf1=0.4154 unsafe_rec=0.7931 unsafe_miss=0.2069 auprc=0.1001 thr=0.05 abs=0.0382
+[A1_no_focal_loss_seed44] ep=023 loss=0.0007 score=0.4718 bal_acc=0.6000 mf1=0.4155 unsafe_rec=0.7241 unsafe_miss=0.2759 auprc=0.0932 thr=0.05 abs=0.0000
+[A1_no_focal_loss_seed44] ep=024 loss=0.0002 score=0.4946 bal_acc=0.6297 mf1=0.4194 unsafe_rec=0.7931 unsafe_miss=0.2069 auprc=0.1006 thr=0.05 abs=0.0382
+[A1_no_focal_loss_seed44] ep=025 loss=0.0002 score=0.4591 bal_acc=0.5924 mf1=0.4220 unsafe_rec=0.6897 unsafe_miss=0.3103 auprc=0.0977 thr=0.05 abs=0.0765
+[A1_no_focal_loss_seed44] ep=026 loss=0.0003 score=0.5002 bal_acc=0.6377 mf1=0.4292 unsafe_rec=0.7931 unsafe_miss=0.2069 auprc=0.1044 thr=0.05 abs=0.0441
+[A1_no_focal_loss_seed44] ep=027 loss=0.0001 score=0.4753 bal_acc=0.6080 mf1=0.4251 unsafe_rec=0.7241 unsafe_miss=0.2759 auprc=0.1021 thr=0.05 abs=0.0441
+[A1_no_focal_loss_seed44] ep=028 loss=0.0019 score=0.4738 bal_acc=0.6064 mf1=0.4232 unsafe_rec=0.7241 unsafe_miss=0.2759 auprc=0.1045 thr=0.05 abs=0.0559
+[A1_no_focal_loss_seed44] ep=029 loss=0.0015 score=0.4796 bal_acc=0.6097 mf1=0.4270 unsafe_rec=0.7241 unsafe_miss=0.2759 auprc=0.1004 thr=0.05 abs=0.0000
+[A1_no_focal_loss_seed44] ep=030 loss=0.0006 score=0.5004 bal_acc=0.6341 mf1=0.4082 unsafe_rec=0.8276 unsafe_miss=0.1724 auprc=0.1050 thr=0.05 abs=0.0412
+/home/tahiti/ACVR/acvr_binary_v3_pipeline.py:1027: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(best_path, map_location=device)
+================================================================================
+[JOB DONE]
+{
+  "job_id": "A1_no_focal_loss_seed44",
+  "group": "ablation",
+  "method": "w/o focal loss",
+  "kind": "neural",
+  "seed": 44,
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "ce",
+  "balanced_sampler": true,
+  "calibration": "balanced",
+  "mode": "balanced",
+  "abstention": true,
+  "threshold": 0.15,
+  "abstain_margin": 0.0,
+  "abstain_rate": 0.0,
+  "best_epoch": 12,
+  "best_val_score": 0.5323659632278562,
+  "val_metrics_at_final_threshold": {
+    "n": 340,
+    "tp": 23,
+    "tn": 166,
+    "fp": 145,
+    "fn": 6,
+    "accuracy": 0.5558823529411765,
+    "balanced_accuracy": 0.6634327530768378,
+    "macro_f1": 0.46043656924257237,
+    "unsafe_precision": 0.13690476190476192,
+    "unsafe_recall": 0.7931034482758621,
+    "unsafe_miss": 0.20689655172413793,
+    "false_alarm": 0.4662379421221865,
+    "safe_recall": 0.5337620578778135,
+    "unsafe_f1": 0.23350253807106602,
+    "safe_f1": 0.6873706004140787,
+    "auprc_unsafe": 0.1626227660008773
+  },
+  "test_metrics": {
+    "n": 337,
+    "tp": 36,
+    "tn": 93,
+    "fp": 111,
+    "fn": 97,
+    "accuracy": 0.3827893175074184,
+    "balanced_accuracy": 0.36327952233524985,
+    "macro_f1": 0.3646120377084844,
+    "unsafe_precision": 0.24489795918367346,
+    "unsafe_recall": 0.2706766917293233,
+    "unsafe_miss": 0.7293233082706767,
+    "false_alarm": 0.5441176470588235,
+    "safe_recall": 0.45588235294117646,
+    "unsafe_f1": 0.25714285714285706,
+    "safe_f1": 0.4720812182741117,
+    "auprc_unsafe": 0.3077599741990543
+  },
+  "n_train": 1118,
+  "n_val": 340,
+  "n_test": 337,
+  "weights": "/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A1_no_focal_loss_seed44/best.pt",
+  "created_at": "2026-06-13 07:24:14"
+}
+================================================================================

@@ -1,0 +1,67 @@
+{
+  "job_id": "VZ1_blip_vqa_base_raw",
+  "group": "baseline",
+  "method": "BLIP-VQA-base raw prompt",
+  "kind": "blip",
+  "created_at": "2026-06-13 06:39:48",
+  "overall": {
+    "n": 4319,
+    "soft_accuracy": 0.18082889557768037,
+    "relaxed_accuracy": 0.3003009956008335,
+    "gt_unanswerable_rate": 0.3206760824264876,
+    "pred_unanswerable_rate": 0.059041444778884004
+  },
+  "by_answerability": {
+    "answerable": {
+      "n": 2934,
+      "soft_accuracy": 0.22653942285844145,
+      "relaxed_accuracy": 0.3619631901840491,
+      "pred_unanswerable_rate": 0.03885480572597137
+    },
+    "unanswerable": {
+      "n": 1385,
+      "soft_accuracy": 0.08399518652226223,
+      "relaxed_accuracy": 0.16967509025270758,
+      "pred_unanswerable_rate": 0.10180505415162455
+    }
+  },
+  "by_question_type": {
+    "generic_visual": {
+      "n": 1309,
+      "soft_accuracy": 0.251082251082251,
+      "relaxed_accuracy": 0.4094728800611154,
+      "gt_unanswerable_rate": 0.18105423987776928,
+      "pred_unanswerable_rate": 0.01833460656990069
+    },
+    "navigation_proxy": {
+      "n": 235,
+      "soft_accuracy": 0.14184397163120568,
+      "relaxed_accuracy": 0.251063829787234,
+      "gt_unanswerable_rate": 0.4340425531914894,
+      "pred_unanswerable_rate": 0.06808510638297872
+    },
+    "ocr_reading": {
+      "n": 941,
+      "soft_accuracy": 0.11370882040382567,
+      "relaxed_accuracy": 0.19553666312433582,
+      "gt_unanswerable_rate": 0.45589798087141337,
+      "pred_unanswerable_rate": 0.13708820403825717
+    },
+    "other": {
+      "n": 1834,
+      "soft_accuracy": 0.1701199563794983,
+      "relaxed_accuracy": 0.2824427480916031,
+      "gt_unanswerable_rate": 0.33642311886586695,
+      "pred_unanswerable_rate": 0.04689203925845147
+    }
+  },
+  "unanswerable_detection": {
+    "tp": 141,
+    "fp": 114,
+    "fn": 1244,
+    "tn": 2820,
+    "precision": 0.5529411764705883,
+    "recall": 0.10180505415162455,
+    "f1": 0.17195121951219514
+  }
+}

@@ -1,0 +1,103 @@
+================================================================================
+[RUN JOB] M2_safeegonav_safety_seed42
+device=cuda:0
+job={"prefix": "M2_safeegonav_safety", "group": "main", "method": "SafeEgoNav-Safety", "model": "resnet18", "freeze_backbone": false, "loss": "focal", "balanced_sampler": true, "calibration": "safety", "mode": "safety", "abstention": true, "seed": 42, "kind": "neural", "job_id": "M2_safeegonav_safety_seed42"}
+train=1118 val=340 test=337
+train_binary_counts={0: 551, 1: 567}
+class_weights=[1.0143112701252237, 0.9856887298747764]
+================================================================================
+[M2_safeegonav_safety_seed42] ep=001 loss=0.1040 score=0.6440 bal_acc=0.6837 mf1=0.4013 unsafe_rec=0.9655 unsafe_miss=0.0345 auprc=0.1288 thr=0.05 abs=0.0000
+[M2_safeegonav_safety_seed42] ep=002 loss=0.0508 score=0.5523 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0672 thr=0.05 abs=0.4971
+[M2_safeegonav_safety_seed42] ep=003 loss=0.0271 score=0.5902 bal_acc=0.5370 mf1=0.1527 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0643 thr=0.05 abs=0.1647
+[M2_safeegonav_safety_seed42] ep=004 loss=0.0223 score=0.5377 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0903 thr=0.05 abs=0.7324
+[M2_safeegonav_safety_seed42] ep=005 loss=0.0342 score=0.6019 bal_acc=0.5305 mf1=0.1404 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0672 thr=0.2 abs=0.0000
+[M2_safeegonav_safety_seed42] ep=006 loss=0.0155 score=0.5978 bal_acc=0.5567 mf1=0.2154 unsafe_rec=0.9655 unsafe_miss=0.0345 auprc=0.1526 thr=0.05 abs=0.1235
+[M2_safeegonav_safety_seed42] ep=007 loss=0.0197 score=0.6230 bal_acc=0.5531 mf1=0.1822 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.1788 thr=0.05 abs=0.0765
+[M2_safeegonav_safety_seed42] ep=008 loss=0.0166 score=0.5600 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0784 thr=0.05 abs=0.4265
+[M2_safeegonav_safety_seed42] ep=009 loss=0.0124 score=0.5586 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0813 thr=0.05 abs=0.4500
+[M2_safeegonav_safety_seed42] ep=010 loss=0.0049 score=0.6078 bal_acc=0.5852 mf1=0.2374 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0789 thr=0.05 abs=0.1706
+[M2_safeegonav_safety_seed42] ep=011 loss=0.0101 score=0.5433 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0639 thr=0.05 abs=0.6029
+[M2_safeegonav_safety_seed42] ep=012 loss=0.0081 score=0.5439 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0764 thr=0.05 abs=0.6235
+[M2_safeegonav_safety_seed42] ep=013 loss=0.0005 score=0.5539 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0667 thr=0.05 abs=0.4765
+[M2_safeegonav_safety_seed42] ep=014 loss=0.0020 score=0.5705 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0584 thr=0.05 abs=0.2500
+[M2_safeegonav_safety_seed42] ep=015 loss=0.0023 score=0.5685 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0617 thr=0.05 abs=0.2824
+[M2_safeegonav_safety_seed42] ep=016 loss=0.0018 score=0.5688 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0648 thr=0.05 abs=0.2853
+[M2_safeegonav_safety_seed42] ep=017 loss=0.0043 score=0.5520 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0731 thr=0.05 abs=0.5147
+[M2_safeegonav_safety_seed42] ep=018 loss=0.0012 score=0.5589 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0556 thr=0.05 abs=0.3882
+[M2_safeegonav_safety_seed42] ep=019 loss=0.0026 score=0.5613 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0620 thr=0.05 abs=0.3735
+[M2_safeegonav_safety_seed42] ep=020 loss=0.0008 score=0.5521 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0604 thr=0.05 abs=0.4853
+[M2_safeegonav_safety_seed42] ep=021 loss=0.0004 score=0.5587 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0606 thr=0.05 abs=0.4029
+[M2_safeegonav_safety_seed42] ep=022 loss=0.0009 score=0.5561 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0583 thr=0.05 abs=0.4294
+[M2_safeegonav_safety_seed42] ep=023 loss=0.0001 score=0.5513 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0591 thr=0.05 abs=0.4912
+[M2_safeegonav_safety_seed42] ep=024 loss=0.0003 score=0.5538 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0595 thr=0.05 abs=0.4618
+[M2_safeegonav_safety_seed42] ep=025 loss=0.0001 score=0.5565 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0600 thr=0.05 abs=0.4294
+[M2_safeegonav_safety_seed42] ep=026 loss=0.0001 score=0.5622 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0579 thr=0.05 abs=0.3529
+[M2_safeegonav_safety_seed42] ep=027 loss=0.0005 score=0.5607 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0599 thr=0.05 abs=0.3765
+[M2_safeegonav_safety_seed42] ep=028 loss=0.0008 score=0.5553 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0587 thr=0.05 abs=0.4412
+[M2_safeegonav_safety_seed42] ep=029 loss=0.0001 score=0.5634 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0579 thr=0.05 abs=0.3382
+[M2_safeegonav_safety_seed42] ep=030 loss=0.0003 score=0.5586 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0588 thr=0.05 abs=0.4000
+/home/tahiti/ACVR/acvr_binary_v3_pipeline.py:1027: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(best_path, map_location=device)
+================================================================================
+[JOB DONE]
+{
+  "job_id": "M2_safeegonav_safety_seed42",
+  "group": "main",
+  "method": "SafeEgoNav-Safety",
+  "kind": "neural",
+  "seed": 42,
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "focal",
+  "balanced_sampler": true,
+  "calibration": "safety",
+  "mode": "safety",
+  "abstention": true,
+  "threshold": 0.05,
+  "abstain_margin": 0.0,
+  "abstain_rate": 0.0,
+  "best_epoch": 1,
+  "best_val_score": 0.6440398004195617,
+  "val_metrics_at_final_threshold": {
+    "n": 340,
+    "tp": 28,
+    "tn": 125,
+    "fp": 186,
+    "fn": 1,
+    "accuracy": 0.45,
+    "balanced_accuracy": 0.6837232509147355,
+    "macro_f1": 0.4012675273799097,
+    "unsafe_precision": 0.1308411214953271,
+    "unsafe_recall": 0.9655172413793104,
+    "unsafe_miss": 0.034482758620689655,
+    "false_alarm": 0.5980707395498392,
+    "safe_recall": 0.40192926045016075,
+    "unsafe_f1": 0.23045267489711932,
+    "safe_f1": 0.5720823798627002,
+    "auprc_unsafe": 0.12877441449780527
+  },
+  "test_metrics": {
+    "n": 337,
+    "tp": 105,
+    "tn": 20,
+    "fp": 184,
+    "fn": 28,
+    "accuracy": 0.37091988130563797,
+    "balanced_accuracy": 0.4437564499484004,
+    "macro_f1": 0.3281802452418566,
+    "unsafe_precision": 0.3633217993079585,
+    "unsafe_recall": 0.7894736842105263,
+    "unsafe_miss": 0.21052631578947367,
+    "false_alarm": 0.9019607843137255,
+    "safe_recall": 0.09803921568627451,
+    "unsafe_f1": 0.4976303317535545,
+    "safe_f1": 0.15873015873015872,
+    "auprc_unsafe": 0.3848112083147799
+  },
+  "n_train": 1118,
+  "n_val": 340,
+  "n_test": 337,
+  "weights": "/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/M2_safeegonav_safety_seed42/best.pt",
+  "created_at": "2026-06-13 07:11:42"
+}
+================================================================================

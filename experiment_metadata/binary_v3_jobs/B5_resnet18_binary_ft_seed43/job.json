@@ -1,0 +1,15 @@
+{
+  "prefix": "B5_resnet18_binary_ft",
+  "group": "baseline",
+  "method": "ResNet18 binary fine-tune",
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "ce",
+  "balanced_sampler": true,
+  "calibration": "none",
+  "mode": "balanced",
+  "abstention": false,
+  "seed": 43,
+  "kind": "neural",
+  "job_id": "B5_resnet18_binary_ft_seed43"
+}

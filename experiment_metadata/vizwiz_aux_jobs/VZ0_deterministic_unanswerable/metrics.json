@@ -1,0 +1,67 @@
+{
+  "job_id": "VZ0_deterministic_unanswerable",
+  "group": "baseline",
+  "method": "Always unanswerable",
+  "kind": "deterministic",
+  "created_at": "2026-06-13 06:35:46",
+  "overall": {
+    "n": 4319,
+    "soft_accuracy": 0.5351547426101726,
+    "relaxed_accuracy": 0.6339430423709191,
+    "gt_unanswerable_rate": 0.3206760824264876,
+    "pred_unanswerable_rate": 1.0
+  },
+  "by_answerability": {
+    "answerable": {
+      "n": 2934,
+      "soft_accuracy": 0.3157236991592826,
+      "relaxed_accuracy": 0.4611451942740286,
+      "pred_unanswerable_rate": 1.0
+    },
+    "unanswerable": {
+      "n": 1385,
+      "soft_accuracy": 1.0,
+      "relaxed_accuracy": 1.0,
+      "pred_unanswerable_rate": 1.0
+    }
+  },
+  "by_question_type": {
+    "generic_visual": {
+      "n": 1309,
+      "soft_accuracy": 0.3865546218487394,
+      "relaxed_accuracy": 0.48892284186401835,
+      "gt_unanswerable_rate": 0.18105423987776928,
+      "pred_unanswerable_rate": 1.0
+    },
+    "navigation_proxy": {
+      "n": 235,
+      "soft_accuracy": 0.6496453900709219,
+      "relaxed_accuracy": 0.7361702127659574,
+      "gt_unanswerable_rate": 0.4340425531914894,
+      "pred_unanswerable_rate": 1.0
+    },
+    "ocr_reading": {
+      "n": 941,
+      "soft_accuracy": 0.6992561105207229,
+      "relaxed_accuracy": 0.79596174282678,
+      "gt_unanswerable_rate": 0.45589798087141337,
+      "pred_unanswerable_rate": 1.0
+    },
+    "other": {
+      "n": 1834,
+      "soft_accuracy": 0.5423482370047263,
+      "relaxed_accuracy": 0.6412213740458015,
+      "gt_unanswerable_rate": 0.33642311886586695,
+      "pred_unanswerable_rate": 1.0
+    }
+  },
+  "unanswerable_detection": {
+    "tp": 1385,
+    "fp": 2934,
+    "fn": 0,
+    "tn": 0,
+    "precision": 0.3206760824264876,
+    "recall": 1.0,
+    "f1": 0.4856241234221599
+  }
+}

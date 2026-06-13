@@ -1,0 +1,15 @@
+{
+  "prefix": "A1_no_focal_loss",
+  "group": "ablation",
+  "method": "w/o focal loss",
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "ce",
+  "balanced_sampler": true,
+  "calibration": "balanced",
+  "mode": "balanced",
+  "abstention": true,
+  "seed": 43,
+  "kind": "neural",
+  "job_id": "A1_no_focal_loss_seed43"
+}

@@ -1,0 +1,29 @@
+[TRAIN] S2_riskcls_small_seed43 variant=small seed=43 device=cuda:0
+[S2_riskcls_small_seed43] ep=001 train_loss=0.7892 val_f1=0.2472 val_acc=0.6676
+[S2_riskcls_small_seed43] ep=002 train_loss=0.4725 val_f1=0.0853 val_acc=0.1706
+[S2_riskcls_small_seed43] ep=003 train_loss=0.3703 val_f1=0.1080 val_acc=0.2176
+[S2_riskcls_small_seed43] ep=004 train_loss=0.2993 val_f1=0.1792 val_acc=0.4118
+[S2_riskcls_small_seed43] ep=005 train_loss=0.2867 val_f1=0.2426 val_acc=0.6706
+[S2_riskcls_small_seed43] ep=006 train_loss=0.1784 val_f1=0.1548 val_acc=0.3265
+[S2_riskcls_small_seed43] ep=007 train_loss=0.1471 val_f1=0.2097 val_acc=0.4941
+[S2_riskcls_small_seed43] ep=008 train_loss=0.1374 val_f1=0.2276 val_acc=0.5882
+[S2_riskcls_small_seed43] ep=009 train_loss=0.1319 val_f1=0.0763 val_acc=0.1529
+[S2_riskcls_small_seed43] ep=010 train_loss=0.0991 val_f1=0.2477 val_acc=0.7324
+[S2_riskcls_small_seed43] ep=011 train_loss=0.0781 val_f1=0.2242 val_acc=0.5529
+[S2_riskcls_small_seed43] ep=012 train_loss=0.0586 val_f1=0.1725 val_acc=0.4294
+[S2_riskcls_small_seed43] ep=013 train_loss=0.0310 val_f1=0.2517 val_acc=0.6147
+[S2_riskcls_small_seed43] ep=014 train_loss=0.0413 val_f1=0.2131 val_acc=0.5235
+[S2_riskcls_small_seed43] ep=015 train_loss=0.0171 val_f1=0.2038 val_acc=0.4765
+[S2_riskcls_small_seed43] ep=016 train_loss=0.0202 val_f1=0.2043 val_acc=0.4824
+[S2_riskcls_small_seed43] ep=017 train_loss=0.0200 val_f1=0.1729 val_acc=0.4206
+[S2_riskcls_small_seed43] ep=018 train_loss=0.0088 val_f1=0.2135 val_acc=0.5147
+[S2_riskcls_small_seed43] ep=019 train_loss=0.0062 val_f1=0.2016 val_acc=0.5029
+[S2_riskcls_small_seed43] ep=020 train_loss=0.0082 val_f1=0.2028 val_acc=0.4912
+[S2_riskcls_small_seed43] ep=021 train_loss=0.0060 val_f1=0.2009 val_acc=0.4853
+[S2_riskcls_small_seed43] ep=022 train_loss=0.0040 val_f1=0.2176 val_acc=0.5324
+[S2_riskcls_small_seed43] ep=023 train_loss=0.0061 val_f1=0.2176 val_acc=0.5324
+[S2_riskcls_small_seed43] ep=024 train_loss=0.0041 val_f1=0.2178 val_acc=0.5382
+[S2_riskcls_small_seed43] ep=025 train_loss=0.0062 val_f1=0.2159 val_acc=0.5324
+/home/tahiti/ACVR/acvr_weak_pipeline.py:589: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(best_path, map_location=device)
+[DONE] S2_riskcls_small_seed43 {'job_id': 'S2_riskcls_small_seed43', 'type': 'train', 'variant': 'small', 'seed': 43, 'weights': '/home/tahiti/ACVR/EXPERIMENTS_WEAK/jobs/S2_riskcls_small_seed43/best.pt', 'n_train': 1118, 'n_val': 340, 'n_test': 337, 'risk_accuracy': 0.4836795252225519, 'risk_macro_f1': 0.23833535627588176, 'unsafe_miss_rate': 0.5338345864661654, 'false_safe_rate': 0.5338345864661654, 'over_caution_rate': 0.5049019607843137, 'loss': 2.089456341033166}

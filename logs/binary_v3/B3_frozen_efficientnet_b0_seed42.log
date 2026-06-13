@@ -1,0 +1,105 @@
+Downloading: "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth" to /home/tahiti/.cache/torch/hub/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth
+  0%|          | 0.00/20.5M [00:00<?, ?B/s]  1%|          | 256k/20.5M [00:00<00:08, 2.61MB/s]  6%|▌         | 1.12M/20.5M [00:00<00:03, 6.25MB/s] 13%|█▎        | 2.75M/20.5M [00:00<00:01, 10.0MB/s] 26%|██▋       | 5.38M/20.5M [00:00<00:00, 16.4MB/s] 40%|████      | 8.25M/20.5M [00:00<00:00, 20.4MB/s] 52%|█████▏    | 10.6M/20.5M [00:00<00:00, 21.0MB/s] 66%|██████▌   | 13.5M/20.5M [00:00<00:00, 23.7MB/s] 78%|███████▊  | 15.9M/20.5M [00:00<00:00, 22.2MB/s] 94%|█████████▍| 19.2M/20.5M [00:00<00:00, 26.0MB/s]100%|██████████| 20.5M/20.5M [00:01<00:00, 21.0MB/s]
+================================================================================
+[RUN JOB] B3_frozen_efficientnet_b0_seed42
+device=cuda:0
+job={"prefix": "B3_frozen_efficientnet_b0", "group": "baseline", "method": "Frozen EfficientNet-B0 + linear", "model": "efficientnet_b0", "freeze_backbone": true, "loss": "ce", "balanced_sampler": true, "calibration": "none", "mode": "balanced", "abstention": false, "seed": 42, "kind": "neural", "job_id": "B3_frozen_efficientnet_b0_seed42"}
+train=1118 val=340 test=337
+train_binary_counts={0: 551, 1: 567}
+class_weights=[1.0143112701252237, 0.9856887298747764]
+================================================================================
+[B3_frozen_efficientnet_b0_seed42] ep=001 loss=0.6790 score=0.5935 bal_acc=0.7277 mf1=0.5404 unsafe_rec=0.7931 unsafe_miss=0.2069 auprc=0.2534 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=002 loss=0.6440 score=0.5102 bal_acc=0.6306 mf1=0.4519 unsafe_rec=0.7241 unsafe_miss=0.2759 auprc=0.1854 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=003 loss=0.6066 score=0.4821 bal_acc=0.6130 mf1=0.4888 unsafe_rec=0.5862 unsafe_miss=0.4138 auprc=0.1591 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=004 loss=0.5850 score=0.4639 bal_acc=0.6011 mf1=0.5015 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.1382 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=005 loss=0.5635 score=0.4671 bal_acc=0.6018 mf1=0.4758 unsafe_rec=0.5862 unsafe_miss=0.4138 auprc=0.1201 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=006 loss=0.5589 score=0.4236 bal_acc=0.5302 mf1=0.3634 unsafe_rec=0.6552 unsafe_miss=0.3448 auprc=0.1056 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=007 loss=0.5431 score=0.4430 bal_acc=0.5786 mf1=0.4759 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.1057 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=008 loss=0.5150 score=0.4475 bal_acc=0.5761 mf1=0.4466 unsafe_rec=0.5862 unsafe_miss=0.4138 auprc=0.1042 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=009 loss=0.4975 score=0.4395 bal_acc=0.5632 mf1=0.4321 unsafe_rec=0.5862 unsafe_miss=0.4138 auprc=0.1051 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=010 loss=0.4890 score=0.4565 bal_acc=0.5816 mf1=0.4244 unsafe_rec=0.6552 unsafe_miss=0.3448 auprc=0.1026 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=011 loss=0.4799 score=0.4295 bal_acc=0.5524 mf1=0.4337 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.1047 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=012 loss=0.4827 score=0.4395 bal_acc=0.5632 mf1=0.4321 unsafe_rec=0.5862 unsafe_miss=0.4138 auprc=0.1054 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=013 loss=0.4793 score=0.4296 bal_acc=0.5540 mf1=0.4355 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.1003 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=014 loss=0.4554 score=0.4546 bal_acc=0.5873 mf1=0.4594 unsafe_rec=0.5862 unsafe_miss=0.4138 auprc=0.1040 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=015 loss=0.4604 score=0.4200 bal_acc=0.5448 mf1=0.4386 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0972 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=016 loss=0.4454 score=0.4440 bal_acc=0.5660 mf1=0.4210 unsafe_rec=0.6207 unsafe_miss=0.3793 auprc=0.1043 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=017 loss=0.4479 score=0.4400 bal_acc=0.5685 mf1=0.4516 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.1062 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=018 loss=0.4474 score=0.4367 bal_acc=0.5636 mf1=0.4463 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.1051 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=019 loss=0.4463 score=0.4440 bal_acc=0.5696 mf1=0.4394 unsafe_rec=0.5862 unsafe_miss=0.4138 auprc=0.1071 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=020 loss=0.4514 score=0.4316 bal_acc=0.5572 mf1=0.4391 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.1000 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=021 loss=0.4358 score=0.4504 bal_acc=0.5772 mf1=0.4339 unsafe_rec=0.6207 unsafe_miss=0.3793 auprc=0.1003 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=022 loss=0.4261 score=0.4209 bal_acc=0.5427 mf1=0.4230 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0922 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=023 loss=0.4382 score=0.4250 bal_acc=0.5528 mf1=0.4474 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0968 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=024 loss=0.4511 score=0.4112 bal_acc=0.5335 mf1=0.4263 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0881 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=025 loss=0.4200 score=0.4364 bal_acc=0.5669 mf1=0.4498 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0933 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=026 loss=0.4208 score=0.4406 bal_acc=0.5680 mf1=0.4376 unsafe_rec=0.5862 unsafe_miss=0.4138 auprc=0.0956 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=027 loss=0.4362 score=0.4170 bal_acc=0.5416 mf1=0.4351 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0921 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=028 loss=0.4356 score=0.4596 bal_acc=0.5917 mf1=0.4505 unsafe_rec=0.6207 unsafe_miss=0.3793 auprc=0.1000 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=029 loss=0.4378 score=0.4341 bal_acc=0.5620 mf1=0.4445 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0971 thr=0.5 abs=0.0000
+[B3_frozen_efficientnet_b0_seed42] ep=030 loss=0.4425 score=0.4383 bal_acc=0.5685 mf1=0.4516 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0979 thr=0.5 abs=0.0000
+/home/tahiti/ACVR/acvr_binary_v3_pipeline.py:1027: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(best_path, map_location=device)
+================================================================================
+[JOB DONE]
+{
+  "job_id": "B3_frozen_efficientnet_b0_seed42",
+  "group": "baseline",
+  "method": "Frozen EfficientNet-B0 + linear",
+  "kind": "neural",
+  "seed": 42,
+  "model": "efficientnet_b0",
+  "freeze_backbone": true,
+  "loss": "ce",
+  "balanced_sampler": true,
+  "calibration": "none",
+  "mode": "balanced",
+  "abstention": false,
+  "threshold": 0.5,
+  "abstain_margin": 0.0,
+  "abstain_rate": 0.0,
+  "best_epoch": 1,
+  "best_val_score": 0.5934763058462367,
+  "val_metrics_at_final_threshold": {
+    "n": 340,
+    "tp": 23,
+    "tn": 206,
+    "fp": 105,
+    "fn": 6,
+    "accuracy": 0.6735294117647059,
+    "balanced_accuracy": 0.7277414347488635,
+    "macro_f1": 0.5403782684414999,
+    "unsafe_precision": 0.1796875,
+    "unsafe_recall": 0.7931034482758621,
+    "unsafe_miss": 0.20689655172413793,
+    "false_alarm": 0.33762057877813506,
+    "safe_recall": 0.662379421221865,
+    "unsafe_f1": 0.2929936305732484,
+    "safe_f1": 0.7877629063097514,
+    "auprc_unsafe": 0.25336220953903976
+  },
+  "test_metrics": {
+    "n": 337,
+    "tp": 49,
+    "tn": 163,
+    "fp": 41,
+    "fn": 84,
+    "accuracy": 0.629080118694362,
+    "balanced_accuracy": 0.5837203302373581,
+    "macro_f1": 0.5811500104401778,
+    "unsafe_precision": 0.5444444444444444,
+    "unsafe_recall": 0.3684210526315789,
+    "unsafe_miss": 0.631578947368421,
+    "false_alarm": 0.20098039215686275,
+    "safe_recall": 0.7990196078431373,
+    "unsafe_f1": 0.43946188340807174,
+    "safe_f1": 0.7228381374722838,
+    "auprc_unsafe": 0.6068221397571961
+  },
+  "n_train": 1118,
+  "n_val": 340,
+  "n_test": 337,
+  "weights": "/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B3_frozen_efficientnet_b0_seed42/best.pt",
+  "created_at": "2026-06-13 06:41:43"
+}
+================================================================================

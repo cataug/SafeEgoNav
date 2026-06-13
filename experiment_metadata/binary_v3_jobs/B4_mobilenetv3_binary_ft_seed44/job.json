@@ -1,0 +1,15 @@
+{
+  "prefix": "B4_mobilenetv3_binary_ft",
+  "group": "baseline",
+  "method": "MobileNetV3 binary fine-tune",
+  "model": "mobilenet_v3_small",
+  "freeze_backbone": false,
+  "loss": "ce",
+  "balanced_sampler": true,
+  "calibration": "none",
+  "mode": "balanced",
+  "abstention": false,
+  "seed": 44,
+  "kind": "neural",
+  "job_id": "B4_mobilenetv3_binary_ft_seed44"
+}

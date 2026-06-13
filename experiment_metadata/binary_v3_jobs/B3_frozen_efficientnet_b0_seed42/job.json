@@ -1,0 +1,15 @@
+{
+  "prefix": "B3_frozen_efficientnet_b0",
+  "group": "baseline",
+  "method": "Frozen EfficientNet-B0 + linear",
+  "model": "efficientnet_b0",
+  "freeze_backbone": true,
+  "loss": "ce",
+  "balanced_sampler": true,
+  "calibration": "none",
+  "mode": "balanced",
+  "abstention": false,
+  "seed": 42,
+  "kind": "neural",
+  "job_id": "B3_frozen_efficientnet_b0_seed42"
+}

@@ -1,0 +1,8 @@
+{
+  "job_id": "VZ3_blip_vqa_base_assistive",
+  "group": "prompt_ablation",
+  "method": "BLIP-VQA-base assistive prompt",
+  "kind": "blip",
+  "model": "Salesforce/blip-vqa-base",
+  "prompt_mode": "assistive"
+}

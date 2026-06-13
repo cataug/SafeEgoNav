@@ -1,0 +1,15 @@
+{
+  "prefix": "A2_no_balanced_sampler",
+  "group": "ablation",
+  "method": "w/o balanced sampler",
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "focal",
+  "balanced_sampler": false,
+  "calibration": "balanced",
+  "mode": "balanced",
+  "abstention": true,
+  "seed": 44,
+  "kind": "neural",
+  "job_id": "A2_no_balanced_sampler_seed44"
+}

@@ -1,0 +1,15 @@
+{
+  "prefix": "B2_frozen_resnet18",
+  "group": "baseline",
+  "method": "Frozen ResNet18 + linear",
+  "model": "resnet18",
+  "freeze_backbone": true,
+  "loss": "ce",
+  "balanced_sampler": true,
+  "calibration": "none",
+  "mode": "balanced",
+  "abstention": false,
+  "seed": 42,
+  "kind": "neural",
+  "job_id": "B2_frozen_resnet18_seed42"
+}

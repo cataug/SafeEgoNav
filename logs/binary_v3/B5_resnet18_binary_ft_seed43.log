@@ -1,0 +1,103 @@
+================================================================================
+[RUN JOB] B5_resnet18_binary_ft_seed43
+device=cuda:0
+job={"prefix": "B5_resnet18_binary_ft", "group": "baseline", "method": "ResNet18 binary fine-tune", "model": "resnet18", "freeze_backbone": false, "loss": "ce", "balanced_sampler": true, "calibration": "none", "mode": "balanced", "abstention": false, "seed": 43, "kind": "neural", "job_id": "B5_resnet18_binary_ft_seed43"}
+train=1118 val=340 test=337
+train_binary_counts={0: 551, 1: 567}
+class_weights=[1.0143112701252237, 0.9856887298747764]
+================================================================================
+[B5_resnet18_binary_ft_seed43] ep=001 loss=0.3452 score=0.2756 bal_acc=0.3703 mf1=0.3653 unsafe_rec=0.2069 unsafe_miss=0.7931 auprc=0.0671 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=002 loss=0.1423 score=0.2836 bal_acc=0.4421 mf1=0.4472 unsafe_rec=0.0000 unsafe_miss=1.0000 auprc=0.0846 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=003 loss=0.0850 score=0.3312 bal_acc=0.4677 mf1=0.4663 unsafe_rec=0.1379 unsafe_miss=0.8621 auprc=0.1172 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=004 loss=0.0374 score=0.2747 bal_acc=0.3598 mf1=0.3317 unsafe_rec=0.2759 unsafe_miss=0.7241 auprc=0.0578 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=005 loss=0.0505 score=0.2619 bal_acc=0.4068 mf1=0.4266 unsafe_rec=0.0000 unsafe_miss=1.0000 auprc=0.0612 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=006 loss=0.0455 score=0.4120 bal_acc=0.5603 mf1=0.5250 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.1183 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=007 loss=0.0314 score=0.2873 bal_acc=0.3997 mf1=0.4013 unsafe_rec=0.1724 unsafe_miss=0.8276 auprc=0.0628 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=008 loss=0.0143 score=0.2842 bal_acc=0.4219 mf1=0.4360 unsafe_rec=0.0690 unsafe_miss=0.9310 auprc=0.0665 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=009 loss=0.0281 score=0.3153 bal_acc=0.4548 mf1=0.4551 unsafe_rec=0.1379 unsafe_miss=0.8621 auprc=0.0737 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=010 loss=0.0223 score=0.3107 bal_acc=0.4436 mf1=0.4455 unsafe_rec=0.1379 unsafe_miss=0.8621 auprc=0.0820 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=011 loss=0.0052 score=0.3023 bal_acc=0.4408 mf1=0.4477 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0759 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=012 loss=0.0048 score=0.2860 bal_acc=0.4102 mf1=0.4232 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0778 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=013 loss=0.0114 score=0.2645 bal_acc=0.3733 mf1=0.3934 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0710 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=014 loss=0.0017 score=0.2667 bal_acc=0.3765 mf1=0.3960 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0733 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=015 loss=0.0091 score=0.3018 bal_acc=0.4408 mf1=0.4477 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0733 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=016 loss=0.0038 score=0.3204 bal_acc=0.4390 mf1=0.4199 unsafe_rec=0.2414 unsafe_miss=0.7586 auprc=0.0705 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=017 loss=0.0029 score=0.3162 bal_acc=0.4463 mf1=0.4420 unsafe_rec=0.1724 unsafe_miss=0.8276 auprc=0.0755 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=018 loss=0.0012 score=0.2670 bal_acc=0.3797 mf1=0.3987 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0657 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=019 loss=0.0023 score=0.2711 bal_acc=0.3877 mf1=0.4052 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0645 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=020 loss=0.0033 score=0.3052 bal_acc=0.4456 mf1=0.4516 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0776 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=021 loss=0.0023 score=0.3172 bal_acc=0.4479 mf1=0.4435 unsafe_rec=0.1724 unsafe_miss=0.8276 auprc=0.0761 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=022 loss=0.0014 score=0.3052 bal_acc=0.4355 mf1=0.4387 unsafe_rec=0.1379 unsafe_miss=0.8621 auprc=0.0768 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=023 loss=0.0033 score=0.2847 bal_acc=0.4018 mf1=0.4104 unsafe_rec=0.1379 unsafe_miss=0.8621 auprc=0.0684 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=024 loss=0.0018 score=0.2529 bal_acc=0.3641 mf1=0.3921 unsafe_rec=0.0690 unsafe_miss=0.9310 auprc=0.0642 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=025 loss=0.0005 score=0.2826 bal_acc=0.3985 mf1=0.4077 unsafe_rec=0.1379 unsafe_miss=0.8621 auprc=0.0665 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=026 loss=0.0004 score=0.2531 bal_acc=0.3641 mf1=0.3921 unsafe_rec=0.0690 unsafe_miss=0.9310 auprc=0.0650 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=027 loss=0.0002 score=0.2531 bal_acc=0.3641 mf1=0.3921 unsafe_rec=0.0690 unsafe_miss=0.9310 auprc=0.0649 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=028 loss=0.0002 score=0.2529 bal_acc=0.3641 mf1=0.3921 unsafe_rec=0.0690 unsafe_miss=0.9310 auprc=0.0643 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=029 loss=0.0001 score=0.2529 bal_acc=0.3641 mf1=0.3921 unsafe_rec=0.0690 unsafe_miss=0.9310 auprc=0.0639 thr=0.5 abs=0.0000
+[B5_resnet18_binary_ft_seed43] ep=030 loss=0.0010 score=0.2532 bal_acc=0.3641 mf1=0.3921 unsafe_rec=0.0690 unsafe_miss=0.9310 auprc=0.0655 thr=0.5 abs=0.0000
+/home/tahiti/ACVR/acvr_binary_v3_pipeline.py:1027: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(best_path, map_location=device)
+================================================================================
+[JOB DONE]
+{
+  "job_id": "B5_resnet18_binary_ft_seed43",
+  "group": "baseline",
+  "method": "ResNet18 binary fine-tune",
+  "kind": "neural",
+  "seed": 43,
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "ce",
+  "balanced_sampler": true,
+  "calibration": "none",
+  "mode": "balanced",
+  "abstention": false,
+  "threshold": 0.5,
+  "abstain_margin": 0.0,
+  "abstain_rate": 0.0,
+  "best_epoch": 6,
+  "best_val_score": 0.4120337789768874,
+  "val_metrics_at_final_threshold": {
+    "n": 340,
+    "tp": 9,
+    "tn": 252,
+    "fp": 59,
+    "fn": 20,
+    "accuracy": 0.7676470588235295,
+    "balanced_accuracy": 0.5603171083268655,
+    "macro_f1": 0.5250305034393733,
+    "unsafe_precision": 0.1323529411764706,
+    "unsafe_recall": 0.3103448275862069,
+    "unsafe_miss": 0.6896551724137931,
+    "false_alarm": 0.18971061093247588,
+    "safe_recall": 0.8102893890675241,
+    "unsafe_f1": 0.18556701030927836,
+    "safe_f1": 0.8644939965694682,
+    "auprc_unsafe": 0.11827398916012252
+  },
+  "test_metrics": {
+    "n": 337,
+    "tp": 23,
+    "tn": 172,
+    "fp": 32,
+    "fn": 110,
+    "accuracy": 0.5786350148367952,
+    "balanced_accuracy": 0.5080347928645143,
+    "macro_f1": 0.47624989055249106,
+    "unsafe_precision": 0.41818181818181815,
+    "unsafe_recall": 0.17293233082706766,
+    "unsafe_miss": 0.8270676691729323,
+    "false_alarm": 0.1568627450980392,
+    "safe_recall": 0.8431372549019608,
+    "unsafe_f1": 0.24468085106382978,
+    "safe_f1": 0.7078189300411524,
+    "auprc_unsafe": 0.39424653112586017
+  },
+  "n_train": 1118,
+  "n_val": 340,
+  "n_test": 337,
+  "weights": "/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B5_resnet18_binary_ft_seed43/best.pt",
+  "created_at": "2026-06-13 06:59:09"
+}
+================================================================================

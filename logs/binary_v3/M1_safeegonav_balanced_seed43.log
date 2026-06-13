@@ -1,0 +1,103 @@
+================================================================================
+[RUN JOB] M1_safeegonav_balanced_seed43
+device=cuda:0
+job={"prefix": "M1_safeegonav_balanced", "group": "main", "method": "SafeEgoNav-Balanced", "model": "resnet18", "freeze_backbone": false, "loss": "focal", "balanced_sampler": true, "calibration": "balanced", "mode": "balanced", "abstention": true, "seed": 43, "kind": "neural", "job_id": "M1_safeegonav_balanced_seed43"}
+train=1118 val=340 test=337
+train_binary_counts={0: 551, 1: 567}
+class_weights=[1.0143112701252237, 0.9856887298747764]
+================================================================================
+[M1_safeegonav_balanced_seed43] ep=001 loss=0.1147 score=0.4129 bal_acc=0.5225 mf1=0.1248 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0537 thr=0.225 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=002 loss=0.0643 score=0.4321 bal_acc=0.5576 mf1=0.2653 unsafe_rec=0.8966 unsafe_miss=0.1034 auprc=0.0677 thr=0.05 abs=0.1676
+[M1_safeegonav_balanced_seed43] ep=003 loss=0.0484 score=0.4564 bal_acc=0.5700 mf1=0.2614 unsafe_rec=0.9310 unsafe_miss=0.0690 auprc=0.0731 thr=0.225 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=004 loss=0.0257 score=0.4260 bal_acc=0.5450 mf1=0.1676 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0632 thr=0.05 abs=0.1000
+[M1_safeegonav_balanced_seed43] ep=005 loss=0.0212 score=0.4486 bal_acc=0.5627 mf1=0.1993 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0635 thr=0.05 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=006 loss=0.0285 score=0.5163 bal_acc=0.6504 mf1=0.3758 unsafe_rec=0.9310 unsafe_miss=0.0690 auprc=0.0834 thr=0.075 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=007 loss=0.0100 score=0.4822 bal_acc=0.6102 mf1=0.3208 unsafe_rec=0.9310 unsafe_miss=0.0690 auprc=0.0876 thr=0.05 abs=0.0824
+[M1_safeegonav_balanced_seed43] ep=008 loss=0.0113 score=0.4450 bal_acc=0.5672 mf1=0.2798 unsafe_rec=0.8966 unsafe_miss=0.1034 auprc=0.0785 thr=0.05 abs=0.1235
+[M1_safeegonav_balanced_seed43] ep=009 loss=0.0122 score=0.4339 bal_acc=0.5667 mf1=0.3914 unsafe_rec=0.6897 unsafe_miss=0.3103 auprc=0.0829 thr=0.05 abs=0.1441
+[M1_safeegonav_balanced_seed43] ep=010 loss=0.0107 score=0.4043 bal_acc=0.5088 mf1=0.3192 unsafe_rec=0.6897 unsafe_miss=0.3103 auprc=0.0706 thr=0.1 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=011 loss=0.0159 score=0.3473 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0678 thr=0.05 abs=0.6029
+[M1_safeegonav_balanced_seed43] ep=012 loss=0.0044 score=0.4888 bal_acc=0.6130 mf1=0.3037 unsafe_rec=0.9655 unsafe_miss=0.0345 auprc=0.0726 thr=0.15 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=013 loss=0.0017 score=0.5210 bal_acc=0.6584 mf1=0.3864 unsafe_rec=0.9310 unsafe_miss=0.0690 auprc=0.0795 thr=0.2 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=014 loss=0.0032 score=0.5132 bal_acc=0.6456 mf1=0.3694 unsafe_rec=0.9310 unsafe_miss=0.0690 auprc=0.0848 thr=0.05 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=015 loss=0.0032 score=0.4542 bal_acc=0.5885 mf1=0.4468 unsafe_rec=0.6207 unsafe_miss=0.3793 auprc=0.0833 thr=0.1 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=016 loss=0.0027 score=0.3882 bal_acc=0.4946 mf1=0.2375 unsafe_rec=0.7931 unsafe_miss=0.2069 auprc=0.0581 thr=0.05 abs=0.0853
+[M1_safeegonav_balanced_seed43] ep=017 loss=0.0024 score=0.3630 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0626 thr=0.05 abs=0.3941
+[M1_safeegonav_balanced_seed43] ep=018 loss=0.0022 score=0.3657 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0572 thr=0.05 abs=0.3471
+[M1_safeegonav_balanced_seed43] ep=019 loss=0.0015 score=0.3599 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0613 thr=0.05 abs=0.4294
+[M1_safeegonav_balanced_seed43] ep=020 loss=0.0010 score=0.3574 bal_acc=0.5000 mf1=0.0786 unsafe_rec=1.0000 unsafe_miss=0.0000 auprc=0.0594 thr=0.05 abs=0.4559
+[M1_safeegonav_balanced_seed43] ep=021 loss=0.0006 score=0.4431 bal_acc=0.5677 mf1=0.3018 unsafe_rec=0.8621 unsafe_miss=0.1379 auprc=0.0672 thr=0.05 abs=0.1118
+[M1_safeegonav_balanced_seed43] ep=022 loss=0.0004 score=0.4880 bal_acc=0.6155 mf1=0.3480 unsafe_rec=0.8966 unsafe_miss=0.1034 auprc=0.0715 thr=0.05 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=023 loss=0.0002 score=0.4689 bal_acc=0.5985 mf1=0.2821 unsafe_rec=0.9655 unsafe_miss=0.0345 auprc=0.0666 thr=0.05 abs=0.1000
+[M1_safeegonav_balanced_seed43] ep=024 loss=0.0002 score=0.4831 bal_acc=0.6066 mf1=0.2942 unsafe_rec=0.9655 unsafe_miss=0.0345 auprc=0.0674 thr=0.05 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=025 loss=0.0003 score=0.4988 bal_acc=0.6258 mf1=0.3223 unsafe_rec=0.9655 unsafe_miss=0.0345 auprc=0.0759 thr=0.05 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=026 loss=0.0009 score=0.4915 bal_acc=0.6183 mf1=0.3321 unsafe_rec=0.9310 unsafe_miss=0.0690 auprc=0.0723 thr=0.05 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=027 loss=0.0005 score=0.4714 bal_acc=0.6017 mf1=0.2869 unsafe_rec=0.9655 unsafe_miss=0.0345 auprc=0.0705 thr=0.05 abs=0.1088
+[M1_safeegonav_balanced_seed43] ep=028 loss=0.0003 score=0.4762 bal_acc=0.6082 mf1=0.2966 unsafe_rec=0.9655 unsafe_miss=0.0345 auprc=0.0694 thr=0.05 abs=0.1059
+[M1_safeegonav_balanced_seed43] ep=029 loss=0.0003 score=0.4890 bal_acc=0.6150 mf1=0.3276 unsafe_rec=0.9310 unsafe_miss=0.0690 auprc=0.0715 thr=0.05 abs=0.0000
+[M1_safeegonav_balanced_seed43] ep=030 loss=0.0002 score=0.4896 bal_acc=0.6171 mf1=0.3502 unsafe_rec=0.8966 unsafe_miss=0.1034 auprc=0.0739 thr=0.075 abs=0.0000
+/home/tahiti/ACVR/acvr_binary_v3_pipeline.py:1027: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(best_path, map_location=device)
+================================================================================
+[JOB DONE]
+{
+  "job_id": "M1_safeegonav_balanced_seed43",
+  "group": "main",
+  "method": "SafeEgoNav-Balanced",
+  "kind": "neural",
+  "seed": 43,
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "focal",
+  "balanced_sampler": true,
+  "calibration": "balanced",
+  "mode": "balanced",
+  "abstention": true,
+  "threshold": 0.2,
+  "abstain_margin": 0.0,
+  "abstain_rate": 0.0,
+  "best_epoch": 13,
+  "best_val_score": 0.5210212056669279,
+  "val_metrics_at_final_threshold": {
+    "n": 340,
+    "tp": 27,
+    "tn": 120,
+    "fp": 191,
+    "fn": 2,
+    "accuracy": 0.4323529411764706,
+    "balanced_accuracy": 0.6584432863953875,
+    "macro_f1": 0.38644799955119635,
+    "unsafe_precision": 0.12385321100917432,
+    "unsafe_recall": 0.9310344827586207,
+    "unsafe_miss": 0.06896551724137931,
+    "false_alarm": 0.6141479099678456,
+    "safe_recall": 0.3858520900321543,
+    "unsafe_f1": 0.21862348178137656,
+    "safe_f1": 0.5542725173210161,
+    "auprc_unsafe": 0.07953508797172353
+  },
+  "test_metrics": {
+    "n": 337,
+    "tp": 77,
+    "tn": 60,
+    "fp": 144,
+    "fn": 56,
+    "accuracy": 0.4065281899109792,
+    "balanced_accuracy": 0.4365325077399381,
+    "macro_f1": 0.40501412429378536,
+    "unsafe_precision": 0.34841628959276016,
+    "unsafe_recall": 0.5789473684210527,
+    "unsafe_miss": 0.42105263157894735,
+    "false_alarm": 0.7058823529411765,
+    "safe_recall": 0.29411764705882354,
+    "unsafe_f1": 0.4350282485875706,
+    "safe_f1": 0.37500000000000006,
+    "auprc_unsafe": 0.30577074667951143
+  },
+  "n_train": 1118,
+  "n_val": 340,
+  "n_test": 337,
+  "weights": "/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/M1_safeegonav_balanced_seed43/best.pt",
+  "created_at": "2026-06-13 07:06:45"
+}
+================================================================================

@@ -28,7 +28,7 @@ hf_cache/
 transformers/
 hub/
 
-# Experiments and checkpoints
+# Heavy experiment artifacts
 EXPERIMENTS*/
 runs/
 checkpoints/
@@ -52,5 +52,6 @@ weights/
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
+# Keep curated logs under logs/
+!logs/
+!logs/**

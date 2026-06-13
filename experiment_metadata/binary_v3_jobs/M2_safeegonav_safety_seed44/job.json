@@ -1,0 +1,15 @@
+{
+  "prefix": "M2_safeegonav_safety",
+  "group": "main",
+  "method": "SafeEgoNav-Safety",
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "focal",
+  "balanced_sampler": true,
+  "calibration": "safety",
+  "mode": "safety",
+  "abstention": true,
+  "seed": 44,
+  "kind": "neural",
+  "job_id": "M2_safeegonav_safety_seed44"
+}

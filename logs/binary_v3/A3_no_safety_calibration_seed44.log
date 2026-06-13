@@ -1,0 +1,103 @@
+================================================================================
+[RUN JOB] A3_no_safety_calibration_seed44
+device=cuda:0
+job={"prefix": "A3_no_safety_calibration", "group": "ablation", "method": "w/o safety calibration", "model": "resnet18", "freeze_backbone": false, "loss": "focal", "balanced_sampler": true, "calibration": "none", "mode": "balanced", "abstention": true, "seed": 44, "kind": "neural", "job_id": "A3_no_safety_calibration_seed44"}
+train=1118 val=340 test=337
+train_binary_counts={0: 551, 1: 567}
+class_weights=[1.0143112701252237, 0.9856887298747764]
+================================================================================
+[A3_no_safety_calibration_seed44] ep=001 loss=0.0982 score=0.1631 bal_acc=0.2229 mf1=0.2216 unsafe_rec=0.1724 unsafe_miss=0.8276 auprc=0.0503 thr=0.5 abs=0.1853
+[A3_no_safety_calibration_seed44] ep=002 loss=0.0411 score=0.3343 bal_acc=0.4271 mf1=0.1234 unsafe_rec=0.7931 unsafe_miss=0.2069 auprc=0.0518 thr=0.5 abs=0.0735
+[A3_no_safety_calibration_seed44] ep=003 loss=0.0382 score=0.2921 bal_acc=0.3712 mf1=0.2298 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0655 thr=0.5 abs=0.0941
+[A3_no_safety_calibration_seed44] ep=004 loss=0.0267 score=0.3044 bal_acc=0.4509 mf1=0.4579 unsafe_rec=0.0690 unsafe_miss=0.9310 auprc=0.1103 thr=0.5 abs=0.0500
+[A3_no_safety_calibration_seed44] ep=005 loss=0.0284 score=0.4220 bal_acc=0.5615 mf1=0.5157 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.1671 thr=0.5 abs=0.0559
+[A3_no_safety_calibration_seed44] ep=006 loss=0.0213 score=0.3591 bal_acc=0.5017 mf1=0.4794 unsafe_rec=0.2414 unsafe_miss=0.7586 auprc=0.1154 thr=0.5 abs=0.0882
+[A3_no_safety_calibration_seed44] ep=007 loss=0.0150 score=0.3339 bal_acc=0.4355 mf1=0.3141 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0653 thr=0.5 abs=0.1235
+[A3_no_safety_calibration_seed44] ep=008 loss=0.0105 score=0.3878 bal_acc=0.5366 mf1=0.5076 unsafe_rec=0.2759 unsafe_miss=0.7241 auprc=0.1222 thr=0.5 abs=0.0706
+[A3_no_safety_calibration_seed44] ep=009 loss=0.0073 score=0.2207 bal_acc=0.3101 mf1=0.3293 unsafe_rec=0.1379 unsafe_miss=0.8621 auprc=0.0533 thr=0.5 abs=0.1118
+[A3_no_safety_calibration_seed44] ep=010 loss=0.0120 score=0.3174 bal_acc=0.4608 mf1=0.4549 unsafe_rec=0.1724 unsafe_miss=0.8276 auprc=0.0793 thr=0.5 abs=0.0971
+[A3_no_safety_calibration_seed44] ep=011 loss=0.0083 score=0.4001 bal_acc=0.5191 mf1=0.4104 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.1231 thr=0.5 abs=0.1118
+[A3_no_safety_calibration_seed44] ep=012 loss=0.0091 score=0.2540 bal_acc=0.3499 mf1=0.3563 unsafe_rec=0.1724 unsafe_miss=0.8276 auprc=0.0826 thr=0.5 abs=0.1088
+[A3_no_safety_calibration_seed44] ep=013 loss=0.0074 score=0.2426 bal_acc=0.3189 mf1=0.3146 unsafe_rec=0.2069 unsafe_miss=0.7931 auprc=0.0920 thr=0.5 abs=0.0912
+[A3_no_safety_calibration_seed44] ep=014 loss=0.0060 score=0.2482 bal_acc=0.3705 mf1=0.3971 unsafe_rec=0.0690 unsafe_miss=0.9310 auprc=0.0576 thr=0.5 abs=0.0853
+[A3_no_safety_calibration_seed44] ep=015 loss=0.0044 score=0.2475 bal_acc=0.3519 mf1=0.3676 unsafe_rec=0.1379 unsafe_miss=0.8621 auprc=0.0666 thr=0.5 abs=0.1118
+[A3_no_safety_calibration_seed44] ep=016 loss=0.0032 score=0.2481 bal_acc=0.3572 mf1=0.3801 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0628 thr=0.5 abs=0.0735
+[A3_no_safety_calibration_seed44] ep=017 loss=0.0028 score=0.2540 bal_acc=0.3652 mf1=0.3868 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0629 thr=0.5 abs=0.0559
+[A3_no_safety_calibration_seed44] ep=018 loss=0.0003 score=0.2544 bal_acc=0.3717 mf1=0.3921 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0616 thr=0.5 abs=0.0912
+[A3_no_safety_calibration_seed44] ep=019 loss=0.0003 score=0.2249 bal_acc=0.3186 mf1=0.3470 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0584 thr=0.5 abs=0.0824
+[A3_no_safety_calibration_seed44] ep=020 loss=0.0024 score=0.2298 bal_acc=0.3266 mf1=0.3541 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0590 thr=0.5 abs=0.0794
+[A3_no_safety_calibration_seed44] ep=021 loss=0.0021 score=0.2286 bal_acc=0.3335 mf1=0.3678 unsafe_rec=0.0690 unsafe_miss=0.9310 auprc=0.0609 thr=0.5 abs=0.0882
+[A3_no_safety_calibration_seed44] ep=022 loss=0.0004 score=0.2814 bal_acc=0.4034 mf1=0.4118 unsafe_rec=0.1379 unsafe_miss=0.8621 auprc=0.0744 thr=0.5 abs=0.0676
+[A3_no_safety_calibration_seed44] ep=023 loss=0.0001 score=0.2955 bal_acc=0.4137 mf1=0.4054 unsafe_rec=0.2069 unsafe_miss=0.7931 auprc=0.0741 thr=0.5 abs=0.0824
+[A3_no_safety_calibration_seed44] ep=024 loss=0.0002 score=0.2861 bal_acc=0.4045 mf1=0.4055 unsafe_rec=0.1724 unsafe_miss=0.8276 auprc=0.0759 thr=0.5 abs=0.0824
+[A3_no_safety_calibration_seed44] ep=025 loss=0.0007 score=0.2757 bal_acc=0.4038 mf1=0.4181 unsafe_rec=0.1034 unsafe_miss=0.8966 auprc=0.0719 thr=0.5 abs=0.0706
+[A3_no_safety_calibration_seed44] ep=026 loss=0.0005 score=0.2976 bal_acc=0.4222 mf1=0.4210 unsafe_rec=0.1724 unsafe_miss=0.8276 auprc=0.0777 thr=0.5 abs=0.0676
+[A3_no_safety_calibration_seed44] ep=027 loss=0.0001 score=0.3038 bal_acc=0.4335 mf1=0.4308 unsafe_rec=0.1724 unsafe_miss=0.8276 auprc=0.0748 thr=0.5 abs=0.0618
+[A3_no_safety_calibration_seed44] ep=028 loss=0.0001 score=0.3084 bal_acc=0.4415 mf1=0.4378 unsafe_rec=0.1724 unsafe_miss=0.8276 auprc=0.0773 thr=0.5 abs=0.0676
+[A3_no_safety_calibration_seed44] ep=029 loss=0.0007 score=0.2976 bal_acc=0.4238 mf1=0.4224 unsafe_rec=0.1724 unsafe_miss=0.8276 auprc=0.0770 thr=0.5 abs=0.0765
+[A3_no_safety_calibration_seed44] ep=030 loss=0.0002 score=0.3127 bal_acc=0.4342 mf1=0.4154 unsafe_rec=0.2414 unsafe_miss=0.7586 auprc=0.0787 thr=0.5 abs=0.0824
+/home/tahiti/ACVR/acvr_binary_v3_pipeline.py:1027: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(best_path, map_location=device)
+================================================================================
+[JOB DONE]
+{
+  "job_id": "A3_no_safety_calibration_seed44",
+  "group": "ablation",
+  "method": "w/o safety calibration",
+  "kind": "neural",
+  "seed": 44,
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "focal",
+  "balanced_sampler": true,
+  "calibration": "none",
+  "mode": "balanced",
+  "abstention": true,
+  "threshold": 0.5,
+  "abstain_margin": 0.1,
+  "abstain_rate": 0.03857566765578635,
+  "best_epoch": 5,
+  "best_val_score": 0.421978539629936,
+  "val_metrics_at_final_threshold": {
+    "n": 340,
+    "tp": 10,
+    "tn": 242,
+    "fp": 69,
+    "fn": 19,
+    "accuracy": 0.7411764705882353,
+    "balanced_accuracy": 0.5614813172192039,
+    "macro_f1": 0.5156695156695157,
+    "unsafe_precision": 0.12658227848101267,
+    "unsafe_recall": 0.3448275862068966,
+    "unsafe_miss": 0.6551724137931034,
+    "false_alarm": 0.22186495176848875,
+    "safe_recall": 0.7781350482315113,
+    "unsafe_f1": 0.18518518518518517,
+    "safe_f1": 0.8461538461538461,
+    "auprc_unsafe": 0.1671106236312056
+  },
+  "test_metrics": {
+    "n": 337,
+    "tp": 24,
+    "tn": 165,
+    "fp": 39,
+    "fn": 109,
+    "accuracy": 0.5608308605341247,
+    "balanced_accuracy": 0.4946373286156568,
+    "macro_f1": 0.4676372641106652,
+    "unsafe_precision": 0.38095238095238093,
+    "unsafe_recall": 0.18045112781954886,
+    "unsafe_miss": 0.8195488721804511,
+    "false_alarm": 0.19117647058823528,
+    "safe_recall": 0.8088235294117647,
+    "unsafe_f1": 0.24489795918367346,
+    "safe_f1": 0.690376569037657,
+    "auprc_unsafe": 0.3640026055293065
+  },
+  "n_train": 1118,
+  "n_val": 340,
+  "n_test": 337,
+  "weights": "/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A3_no_safety_calibration_seed44/best.pt",
+  "created_at": "2026-06-13 07:39:12"
+}
+================================================================================

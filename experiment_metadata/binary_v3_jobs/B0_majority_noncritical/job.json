@@ -1,0 +1,8 @@
+{
+  "job_id": "B0_majority_noncritical",
+  "group": "baseline",
+  "method": "Majority non-critical",
+  "kind": "deterministic",
+  "deterministic_pred": 0,
+  "seed": null
+}

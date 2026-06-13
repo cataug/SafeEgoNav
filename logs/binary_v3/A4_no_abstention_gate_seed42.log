@@ -1,0 +1,103 @@
+================================================================================
+[RUN JOB] A4_no_abstention_gate_seed42
+device=cuda:0
+job={"prefix": "A4_no_abstention_gate", "group": "ablation", "method": "w/o abstention gate", "model": "resnet18", "freeze_backbone": false, "loss": "focal", "balanced_sampler": true, "calibration": "balanced", "mode": "balanced", "abstention": false, "seed": 42, "kind": "neural", "job_id": "A4_no_abstention_gate_seed42"}
+train=1118 val=340 test=337
+train_binary_counts={0: 551, 1: 567}
+class_weights=[1.0143112701252237, 0.9856887298747764]
+================================================================================
+[A4_no_abstention_gate_seed42] ep=001 loss=0.1035 score=0.5813 bal_acc=0.7324 mf1=0.4809 unsafe_rec=0.9310 unsafe_miss=0.0690 auprc=0.1303 thr=0.075 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=002 loss=0.0495 score=0.3515 bal_acc=0.4435 mf1=0.3239 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0774 thr=0.05 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=003 loss=0.0237 score=0.4274 bal_acc=0.5369 mf1=0.3189 unsafe_rec=0.7586 unsafe_miss=0.2414 auprc=0.0728 thr=0.05 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=004 loss=0.0352 score=0.5015 bal_acc=0.6450 mf1=0.4691 unsafe_rec=0.7241 unsafe_miss=0.2759 auprc=0.0946 thr=0.125 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=005 loss=0.0186 score=0.2785 bal_acc=0.4421 mf1=0.4472 unsafe_rec=0.0000 unsafe_miss=1.0000 auprc=0.0592 thr=0.9 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=006 loss=0.0241 score=0.4301 bal_acc=0.5536 mf1=0.4212 unsafe_rec=0.5862 unsafe_miss=0.4138 auprc=0.0891 thr=0.075 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=007 loss=0.0097 score=0.2939 bal_acc=0.4759 mf1=0.4654 unsafe_rec=0.0000 unsafe_miss=1.0000 auprc=0.0564 thr=0.9 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=008 loss=0.0064 score=0.3312 bal_acc=0.4377 mf1=0.3874 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.0683 thr=0.3 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=009 loss=0.0160 score=0.4548 bal_acc=0.5771 mf1=0.3710 unsafe_rec=0.7586 unsafe_miss=0.2414 auprc=0.0729 thr=0.25 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=010 loss=0.0065 score=0.2919 bal_acc=0.3627 mf1=0.1958 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0535 thr=0.05 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=011 loss=0.0091 score=0.4287 bal_acc=0.5661 mf1=0.4747 unsafe_rec=0.4828 unsafe_miss=0.5172 auprc=0.0905 thr=0.15 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=012 loss=0.0032 score=0.4210 bal_acc=0.5549 mf1=0.4623 unsafe_rec=0.4828 unsafe_miss=0.5172 auprc=0.0872 thr=0.275 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=013 loss=0.0021 score=0.3823 bal_acc=0.4881 mf1=0.3609 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0735 thr=0.1 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=014 loss=0.0011 score=0.4044 bal_acc=0.5255 mf1=0.4175 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0793 thr=0.05 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=015 loss=0.0013 score=0.3975 bal_acc=0.5248 mf1=0.4421 unsafe_rec=0.4483 unsafe_miss=0.5517 auprc=0.0806 thr=0.275 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=016 loss=0.0029 score=0.4376 bal_acc=0.5513 mf1=0.3380 unsafe_rec=0.7586 unsafe_miss=0.2414 auprc=0.0742 thr=0.05 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=017 loss=0.0021 score=0.4127 bal_acc=0.5278 mf1=0.3919 unsafe_rec=0.5862 unsafe_miss=0.4138 auprc=0.0843 thr=0.05 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=018 loss=0.0025 score=0.3285 bal_acc=0.4345 mf1=0.3841 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.0650 thr=0.075 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=019 loss=0.0025 score=0.3892 bal_acc=0.5030 mf1=0.3925 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0744 thr=0.05 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=020 loss=0.0011 score=0.4148 bal_acc=0.5384 mf1=0.4316 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0912 thr=0.05 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=021 loss=0.0003 score=0.4020 bal_acc=0.5223 mf1=0.4139 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0775 thr=0.125 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=022 loss=0.0005 score=0.4003 bal_acc=0.5044 mf1=0.3315 unsafe_rec=0.6552 unsafe_miss=0.3448 auprc=0.0750 thr=0.05 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=023 loss=0.0002 score=0.3875 bal_acc=0.4998 mf1=0.3890 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0761 thr=0.1 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=024 loss=0.0001 score=0.3865 bal_acc=0.4982 mf1=0.3872 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0764 thr=0.1 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=025 loss=0.0002 score=0.3882 bal_acc=0.4925 mf1=0.3504 unsafe_rec=0.5862 unsafe_miss=0.4138 auprc=0.0765 thr=0.05 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=026 loss=0.0004 score=0.3926 bal_acc=0.4952 mf1=0.3372 unsafe_rec=0.6207 unsafe_miss=0.3793 auprc=0.0777 thr=0.05 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=027 loss=0.0001 score=0.3978 bal_acc=0.5106 mf1=0.3868 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0787 thr=0.15 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=028 loss=0.0002 score=0.3763 bal_acc=0.4821 mf1=0.3690 unsafe_rec=0.5172 unsafe_miss=0.4828 auprc=0.0762 thr=0.075 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=029 loss=0.0001 score=0.4029 bal_acc=0.5077 mf1=0.3356 unsafe_rec=0.6552 unsafe_miss=0.3448 auprc=0.0773 thr=0.05 abs=0.0000
+[A4_no_abstention_gate_seed42] ep=030 loss=0.0002 score=0.3914 bal_acc=0.5009 mf1=0.3758 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.0776 thr=0.1 abs=0.0000
+/home/tahiti/ACVR/acvr_binary_v3_pipeline.py:1027: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(best_path, map_location=device)
+================================================================================
+[JOB DONE]
+{
+  "job_id": "A4_no_abstention_gate_seed42",
+  "group": "ablation",
+  "method": "w/o abstention gate",
+  "kind": "neural",
+  "seed": 42,
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "focal",
+  "balanced_sampler": true,
+  "calibration": "balanced",
+  "mode": "balanced",
+  "abstention": false,
+  "threshold": 0.075,
+  "abstain_margin": 0.0,
+  "abstain_rate": 0.0,
+  "best_epoch": 1,
+  "best_val_score": 0.5812862667594864,
+  "val_metrics_at_final_threshold": {
+    "n": 340,
+    "tp": 27,
+    "tn": 166,
+    "fp": 145,
+    "fn": 2,
+    "accuracy": 0.5676470588235294,
+    "balanced_accuracy": 0.732398270318217,
+    "macro_f1": 0.4808836817997694,
+    "unsafe_precision": 0.1569767441860465,
+    "unsafe_recall": 0.9310344827586207,
+    "unsafe_miss": 0.06896551724137931,
+    "false_alarm": 0.4662379421221865,
+    "safe_recall": 0.5337620578778135,
+    "unsafe_f1": 0.26865671641791045,
+    "safe_f1": 0.6931106471816284,
+    "auprc_unsafe": 0.13032246400998657
+  },
+  "test_metrics": {
+    "n": 337,
+    "tp": 92,
+    "tn": 52,
+    "fp": 152,
+    "fn": 41,
+    "accuracy": 0.42729970326409494,
+    "balanced_accuracy": 0.4733156420462922,
+    "macro_f1": 0.41911600532290183,
+    "unsafe_precision": 0.3770491803278688,
+    "unsafe_recall": 0.6917293233082706,
+    "unsafe_miss": 0.3082706766917293,
+    "false_alarm": 0.7450980392156863,
+    "safe_recall": 0.2549019607843137,
+    "unsafe_f1": 0.4880636604774536,
+    "safe_f1": 0.35016835016835013,
+    "auprc_unsafe": 0.38529350273270907
+  },
+  "n_train": 1118,
+  "n_val": 340,
+  "n_test": 337,
+  "weights": "/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/A4_no_abstention_gate_seed42/best.pt",
+  "created_at": "2026-06-13 07:41:32"
+}
+================================================================================

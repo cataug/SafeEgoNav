@@ -1,0 +1,67 @@
+{
+  "job_id": "VZ3_blip_vqa_base_assistive",
+  "group": "prompt_ablation",
+  "method": "BLIP-VQA-base assistive prompt",
+  "kind": "blip",
+  "created_at": "2026-06-13 06:48:30",
+  "overall": {
+    "n": 4319,
+    "soft_accuracy": 0.05093771706413525,
+    "relaxed_accuracy": 0.0835841630006946,
+    "gt_unanswerable_rate": 0.3206760824264876,
+    "pred_unanswerable_rate": 0.2097707802732114
+  },
+  "by_answerability": {
+    "answerable": {
+      "n": 2934,
+      "soft_accuracy": 0.051465576005453297,
+      "relaxed_accuracy": 0.0790729379686435,
+      "pred_unanswerable_rate": 0.18507157464212678
+    },
+    "unanswerable": {
+      "n": 1385,
+      "soft_accuracy": 0.049819494584837566,
+      "relaxed_accuracy": 0.09314079422382672,
+      "pred_unanswerable_rate": 0.2620938628158845
+    }
+  },
+  "by_question_type": {
+    "generic_visual": {
+      "n": 1309,
+      "soft_accuracy": 0.011713776419658775,
+      "relaxed_accuracy": 0.029793735676088617,
+      "gt_unanswerable_rate": 0.18105423987776928,
+      "pred_unanswerable_rate": 0.18105423987776928
+    },
+    "navigation_proxy": {
+      "n": 235,
+      "soft_accuracy": 0.08936170212765956,
+      "relaxed_accuracy": 0.1574468085106383,
+      "gt_unanswerable_rate": 0.4340425531914894,
+      "pred_unanswerable_rate": 0.26382978723404255
+    },
+    "ocr_reading": {
+      "n": 941,
+      "soft_accuracy": 0.06695005313496281,
+      "relaxed_accuracy": 0.10201912858660998,
+      "gt_unanswerable_rate": 0.45589798087141337,
+      "pred_unanswerable_rate": 0.17747077577045697
+    },
+    "other": {
+      "n": 1834,
+      "soft_accuracy": 0.06579425663395128,
+      "relaxed_accuracy": 0.10305343511450382,
+      "gt_unanswerable_rate": 0.33642311886586695,
+      "pred_unanswerable_rate": 0.23991275899672845
+    }
+  },
+  "unanswerable_detection": {
+    "tp": 363,
+    "fp": 543,
+    "fn": 1022,
+    "tn": 2391,
+    "precision": 0.40066225165562913,
+    "recall": 0.2620938628158845,
+    "f1": 0.3168921868179834
+  }
+}

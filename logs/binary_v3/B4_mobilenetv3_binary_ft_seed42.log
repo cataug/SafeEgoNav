@@ -1,0 +1,103 @@
+================================================================================
+[RUN JOB] B4_mobilenetv3_binary_ft_seed42
+device=cuda:0
+job={"prefix": "B4_mobilenetv3_binary_ft", "group": "baseline", "method": "MobileNetV3 binary fine-tune", "model": "mobilenet_v3_small", "freeze_backbone": false, "loss": "ce", "balanced_sampler": true, "calibration": "none", "mode": "balanced", "abstention": false, "seed": 42, "kind": "neural", "job_id": "B4_mobilenetv3_binary_ft_seed42"}
+train=1118 val=340 test=337
+train_binary_counts={0: 551, 1: 567}
+class_weights=[1.0143112701252237, 0.9856887298747764]
+================================================================================
+[B4_mobilenetv3_binary_ft_seed42] ep=001 loss=0.5237 score=0.3922 bal_acc=0.5447 mf1=0.5167 unsafe_rec=0.2759 unsafe_miss=0.7241 auprc=0.0905 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=002 loss=0.2200 score=0.3814 bal_acc=0.5201 mf1=0.4806 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0916 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=003 loss=0.0998 score=0.4474 bal_acc=0.5781 mf1=0.4624 unsafe_rec=0.5517 unsafe_miss=0.4483 auprc=0.1128 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=004 loss=0.0582 score=0.5478 bal_acc=0.6751 mf1=0.4901 unsafe_rec=0.7586 unsafe_miss=0.2414 auprc=0.2140 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=005 loss=0.0508 score=0.3261 bal_acc=0.4212 mf1=0.3576 unsafe_rec=0.3793 unsafe_miss=0.6207 auprc=0.0768 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=006 loss=0.0180 score=0.2720 bal_acc=0.3602 mf1=0.3445 unsafe_rec=0.2414 unsafe_miss=0.7586 auprc=0.0597 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=007 loss=0.0095 score=0.3810 bal_acc=0.4890 mf1=0.3908 unsafe_rec=0.4828 unsafe_miss=0.5172 auprc=0.0927 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=008 loss=0.0306 score=0.3184 bal_acc=0.4273 mf1=0.3992 unsafe_rec=0.2759 unsafe_miss=0.7241 auprc=0.0734 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=009 loss=0.0191 score=0.3791 bal_acc=0.4963 mf1=0.4241 unsafe_rec=0.4138 unsafe_miss=0.5862 auprc=0.0937 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=010 loss=0.0035 score=0.3370 bal_acc=0.4510 mf1=0.4118 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0767 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=011 loss=0.0060 score=0.3538 bal_acc=0.4682 mf1=0.4182 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.0893 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=012 loss=0.0039 score=0.3619 bal_acc=0.4880 mf1=0.4481 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0910 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=013 loss=0.0021 score=0.3187 bal_acc=0.4152 mf1=0.3642 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.0745 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=014 loss=0.0020 score=0.3135 bal_acc=0.4124 mf1=0.3735 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0745 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=015 loss=0.0031 score=0.3717 bal_acc=0.4855 mf1=0.4245 unsafe_rec=0.3793 unsafe_miss=0.6207 auprc=0.1082 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=016 loss=0.0028 score=0.3700 bal_acc=0.4754 mf1=0.4022 unsafe_rec=0.4138 unsafe_miss=0.5862 auprc=0.1125 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=017 loss=0.0014 score=0.3703 bal_acc=0.4807 mf1=0.4196 unsafe_rec=0.3793 unsafe_miss=0.6207 auprc=0.1159 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=018 loss=0.0075 score=0.3313 bal_acc=0.4329 mf1=0.3825 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.0836 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=019 loss=0.0048 score=0.3398 bal_acc=0.4405 mf1=0.3781 unsafe_rec=0.3793 unsafe_miss=0.6207 auprc=0.0857 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=020 loss=0.0010 score=0.3754 bal_acc=0.4846 mf1=0.3994 unsafe_rec=0.4483 unsafe_miss=0.5517 auprc=0.0943 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=021 loss=0.0005 score=0.3546 bal_acc=0.4614 mf1=0.3998 unsafe_rec=0.3793 unsafe_miss=0.6207 auprc=0.0956 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=022 loss=0.0006 score=0.3720 bal_acc=0.4818 mf1=0.4090 unsafe_rec=0.4138 unsafe_miss=0.5862 auprc=0.1029 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=023 loss=0.0007 score=0.3686 bal_acc=0.4770 mf1=0.4039 unsafe_rec=0.4138 unsafe_miss=0.5862 auprc=0.1004 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=024 loss=0.0007 score=0.3419 bal_acc=0.4473 mf1=0.3972 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.0928 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=025 loss=0.0003 score=0.3463 bal_acc=0.4538 mf1=0.4037 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.0955 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=026 loss=0.0018 score=0.3506 bal_acc=0.4586 mf1=0.4085 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.1024 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=027 loss=0.0010 score=0.3416 bal_acc=0.4510 mf1=0.4118 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0997 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=028 loss=0.0018 score=0.3387 bal_acc=0.4478 mf1=0.4087 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0945 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=029 loss=0.0003 score=0.3409 bal_acc=0.4510 mf1=0.4118 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0962 thr=0.5 abs=0.0000
+[B4_mobilenetv3_binary_ft_seed42] ep=030 loss=0.0003 score=0.3363 bal_acc=0.4446 mf1=0.4055 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0922 thr=0.5 abs=0.0000
+/home/tahiti/ACVR/acvr_binary_v3_pipeline.py:1027: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(best_path, map_location=device)
+================================================================================
+[JOB DONE]
+{
+  "job_id": "B4_mobilenetv3_binary_ft_seed42",
+  "group": "baseline",
+  "method": "MobileNetV3 binary fine-tune",
+  "kind": "neural",
+  "seed": 42,
+  "model": "mobilenet_v3_small",
+  "freeze_backbone": false,
+  "loss": "ce",
+  "balanced_sampler": true,
+  "calibration": "none",
+  "mode": "balanced",
+  "abstention": false,
+  "threshold": 0.5,
+  "abstain_margin": 0.0,
+  "abstain_rate": 0.0,
+  "best_epoch": 4,
+  "best_val_score": 0.5478083786885862,
+  "val_metrics_at_final_threshold": {
+    "n": 340,
+    "tp": 22,
+    "tn": 184,
+    "fp": 127,
+    "fn": 7,
+    "accuracy": 0.6058823529411764,
+    "balanced_accuracy": 0.6751302805189046,
+    "macro_f1": 0.49012937015981023,
+    "unsafe_precision": 0.1476510067114094,
+    "unsafe_recall": 0.7586206896551724,
+    "unsafe_miss": 0.2413793103448276,
+    "false_alarm": 0.40836012861736337,
+    "safe_recall": 0.5916398713826366,
+    "unsafe_f1": 0.24719101123595508,
+    "safe_f1": 0.7330677290836654,
+    "auprc_unsafe": 0.21403163673377723
+  },
+  "test_metrics": {
+    "n": 337,
+    "tp": 57,
+    "tn": 90,
+    "fp": 114,
+    "fn": 76,
+    "accuracy": 0.4362017804154303,
+    "balanced_accuracy": 0.43487394957983194,
+    "macro_f1": 0.4307432432432432,
+    "unsafe_precision": 0.3333333333333333,
+    "unsafe_recall": 0.42857142857142855,
+    "unsafe_miss": 0.5714285714285714,
+    "false_alarm": 0.5588235294117647,
+    "safe_recall": 0.4411764705882353,
+    "unsafe_f1": 0.375,
+    "safe_f1": 0.48648648648648646,
+    "auprc_unsafe": 0.35037328023032766
+  },
+  "n_train": 1118,
+  "n_val": 340,
+  "n_test": 337,
+  "weights": "/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B4_mobilenetv3_binary_ft_seed42/best.pt",
+  "created_at": "2026-06-13 06:49:11"
+}
+================================================================================

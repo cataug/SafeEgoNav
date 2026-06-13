@@ -1,0 +1,8 @@
+{
+  "job_id": "B1_conservative_unsafe",
+  "group": "baseline",
+  "method": "Conservative unsafe",
+  "kind": "deterministic",
+  "deterministic_pred": 1,
+  "seed": null
+}

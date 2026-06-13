@@ -1,0 +1,103 @@
+================================================================================
+[RUN JOB] B2_frozen_resnet18_seed44
+device=cuda:0
+job={"prefix": "B2_frozen_resnet18", "group": "baseline", "method": "Frozen ResNet18 + linear", "model": "resnet18", "freeze_backbone": true, "loss": "ce", "balanced_sampler": true, "calibration": "none", "mode": "balanced", "abstention": false, "seed": 44, "kind": "neural", "job_id": "B2_frozen_resnet18_seed44"}
+train=1118 val=340 test=337
+train_binary_counts={0: 551, 1: 567}
+class_weights=[1.0143112701252237, 0.9856887298747764]
+================================================================================
+[B2_frozen_resnet18_seed44] ep=001 loss=0.7379 score=0.3249 bal_acc=0.4102 mf1=0.2998 unsafe_rec=0.4828 unsafe_miss=0.5172 auprc=0.0658 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=002 loss=0.6899 score=0.3250 bal_acc=0.4175 mf1=0.3397 unsafe_rec=0.4138 unsafe_miss=0.5862 auprc=0.0676 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=003 loss=0.6615 score=0.3306 bal_acc=0.4235 mf1=0.3317 unsafe_rec=0.4483 unsafe_miss=0.5517 auprc=0.0625 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=004 loss=0.6324 score=0.3353 bal_acc=0.4457 mf1=0.3956 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.0645 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=005 loss=0.6116 score=0.3214 bal_acc=0.4054 mf1=0.2939 unsafe_rec=0.4828 unsafe_miss=0.5172 auprc=0.0643 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=006 loss=0.5586 score=0.3382 bal_acc=0.4489 mf1=0.3988 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.0695 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=007 loss=0.5684 score=0.3223 bal_acc=0.4180 mf1=0.3541 unsafe_rec=0.3793 unsafe_miss=0.6207 auprc=0.0677 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=008 loss=0.5566 score=0.3103 bal_acc=0.3913 mf1=0.2935 unsafe_rec=0.4483 unsafe_miss=0.5517 auprc=0.0663 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=009 loss=0.5488 score=0.3400 bal_acc=0.4522 mf1=0.4021 unsafe_rec=0.3448 unsafe_miss=0.6552 auprc=0.0690 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=010 loss=0.5150 score=0.3119 bal_acc=0.4124 mf1=0.3735 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0665 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=011 loss=0.5090 score=0.3295 bal_acc=0.4413 mf1=0.4023 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0676 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=012 loss=0.5084 score=0.3475 bal_acc=0.4788 mf1=0.4485 unsafe_rec=0.2759 unsafe_miss=0.7241 auprc=0.0675 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=013 loss=0.4992 score=0.2893 bal_acc=0.3754 mf1=0.3352 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0662 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=014 loss=0.4832 score=0.3140 bal_acc=0.4225 mf1=0.3945 unsafe_rec=0.2759 unsafe_miss=0.7241 auprc=0.0659 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=015 loss=0.5132 score=0.2949 bal_acc=0.3851 mf1=0.3454 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0645 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=016 loss=0.4830 score=0.3274 bal_acc=0.4381 mf1=0.3992 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0667 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=017 loss=0.4834 score=0.3102 bal_acc=0.4161 mf1=0.3883 unsafe_rec=0.2759 unsafe_miss=0.7241 auprc=0.0660 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=018 loss=0.4828 score=0.2963 bal_acc=0.3867 mf1=0.3471 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0666 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=019 loss=0.4682 score=0.3014 bal_acc=0.3947 mf1=0.3554 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0676 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=020 loss=0.4796 score=0.3361 bal_acc=0.4526 mf1=0.4134 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0675 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=021 loss=0.4710 score=0.3059 bal_acc=0.4028 mf1=0.3637 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0657 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=022 loss=0.4693 score=0.3357 bal_acc=0.4510 mf1=0.4118 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0702 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=023 loss=0.4550 score=0.3186 bal_acc=0.4237 mf1=0.3848 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0659 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=024 loss=0.4651 score=0.3314 bal_acc=0.4446 mf1=0.4055 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0675 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=025 loss=0.4771 score=0.3113 bal_acc=0.4108 mf1=0.3719 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0683 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=026 loss=0.4766 score=0.3061 bal_acc=0.4028 mf1=0.3637 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0666 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=027 loss=0.4520 score=0.3229 bal_acc=0.4301 mf1=0.3912 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0686 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=028 loss=0.4682 score=0.3217 bal_acc=0.4354 mf1=0.4069 unsafe_rec=0.2759 unsafe_miss=0.7241 auprc=0.0665 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=029 loss=0.4734 score=0.3248 bal_acc=0.4333 mf1=0.3944 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0680 thr=0.5 abs=0.0000
+[B2_frozen_resnet18_seed44] ep=030 loss=0.4658 score=0.3036 bal_acc=0.3979 mf1=0.3587 unsafe_rec=0.3103 unsafe_miss=0.6897 auprc=0.0688 thr=0.5 abs=0.0000
+/home/tahiti/ACVR/acvr_binary_v3_pipeline.py:1027: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(best_path, map_location=device)
+================================================================================
+[JOB DONE]
+{
+  "job_id": "B2_frozen_resnet18_seed44",
+  "group": "baseline",
+  "method": "Frozen ResNet18 + linear",
+  "kind": "neural",
+  "seed": 44,
+  "model": "resnet18",
+  "freeze_backbone": true,
+  "loss": "ce",
+  "balanced_sampler": true,
+  "calibration": "none",
+  "mode": "balanced",
+  "abstention": false,
+  "threshold": 0.5,
+  "abstain_margin": 0.0,
+  "abstain_rate": 0.0,
+  "best_epoch": 12,
+  "best_val_score": 0.34746408995489436,
+  "val_metrics_at_final_threshold": {
+    "n": 340,
+    "tp": 8,
+    "tn": 212,
+    "fp": 99,
+    "fn": 21,
+    "accuracy": 0.6470588235294118,
+    "balanced_accuracy": 0.47876704734449493,
+    "macro_f1": 0.44852941176470584,
+    "unsafe_precision": 0.07476635514018691,
+    "unsafe_recall": 0.27586206896551724,
+    "unsafe_miss": 0.7241379310344828,
+    "false_alarm": 0.3183279742765273,
+    "safe_recall": 0.6816720257234726,
+    "unsafe_f1": 0.1176470588235294,
+    "safe_f1": 0.7794117647058822,
+    "auprc_unsafe": 0.0674899285871744
+  },
+  "test_metrics": {
+    "n": 337,
+    "tp": 42,
+    "tn": 158,
+    "fp": 46,
+    "fn": 91,
+    "accuracy": 0.5934718100890207,
+    "balanced_accuracy": 0.5451496388028896,
+    "macro_f1": 0.5388311208334582,
+    "unsafe_precision": 0.4772727272727273,
+    "unsafe_recall": 0.3157894736842105,
+    "unsafe_miss": 0.6842105263157895,
+    "false_alarm": 0.22549019607843138,
+    "safe_recall": 0.7745098039215687,
+    "unsafe_f1": 0.3800904977375566,
+    "safe_f1": 0.6975717439293598,
+    "auprc_unsafe": 0.5109742741351255
+  },
+  "n_train": 1118,
+  "n_val": 340,
+  "n_test": 337,
+  "weights": "/home/tahiti/ACVR/EXPERIMENTS_BINARY_V3/jobs/B2_frozen_resnet18_seed44/best.pt",
+  "created_at": "2026-06-13 06:39:12"
+}
+================================================================================

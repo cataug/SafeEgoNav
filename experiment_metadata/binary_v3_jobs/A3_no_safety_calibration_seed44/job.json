@@ -1,0 +1,15 @@
+{
+  "prefix": "A3_no_safety_calibration",
+  "group": "ablation",
+  "method": "w/o safety calibration",
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "focal",
+  "balanced_sampler": true,
+  "calibration": "none",
+  "mode": "balanced",
+  "abstention": true,
+  "seed": 44,
+  "kind": "neural",
+  "job_id": "A3_no_safety_calibration_seed44"
+}

@@ -1,0 +1,15 @@
+{
+  "prefix": "M1_safeegonav_balanced",
+  "group": "main",
+  "method": "SafeEgoNav-Balanced",
+  "model": "resnet18",
+  "freeze_backbone": false,
+  "loss": "focal",
+  "balanced_sampler": true,
+  "calibration": "balanced",
+  "mode": "balanced",
+  "abstention": true,
+  "seed": 42,
+  "kind": "neural",
+  "job_id": "M1_safeegonav_balanced_seed42"
+}
