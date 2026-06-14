@@ -55,3 +55,7 @@ Thumbs.db
 # Keep curated logs under logs/
 !logs/
 !logs/**
+
+# Keep curated visual audit outputs
+!visual_audit/
+!visual_audit/**

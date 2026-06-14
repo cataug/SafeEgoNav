@@ -1,0 +1,81 @@
+
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>SafeEgoNav Visual Audit</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 28px; line-height: 1.45; }
+h1 { margin-bottom: 0; }
+h2 { margin-top: 28px; }
+code { background:#f2f2f2; padding:2px 4px; border-radius:4px; }
+table { border-collapse: collapse; margin: 12px 0; }
+td, th { border: 1px solid #ddd; padding: 6px 8px; }
+th { background: #f7f7f7; }
+.small { color:#555; }
+</style>
+</head>
+<body>
+
+<h1>SafeEgoNav Visual Audit</h1>
+<p class='small'>Root: <code>/home/tahiti/ACVR</code></p>
+<p>Selected SafeEgoNav job: <code>M2_safeegonav_safety_seed44</code><br>
+Selected baseline job: <code>B3_frozen_efficientnet_b0_seed42</code></p>
+<h2>Selected BLV summary</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>TP</th>
+      <th>TN</th>
+      <th>FP</th>
+      <th>FN</th>
+      <th>accuracy</th>
+      <th>balanced_accuracy</th>
+      <th>unsafe_recall</th>
+      <th>unsafe_miss</th>
+      <th>false_alarm</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SafeEgoNav</td>
+      <td>74</td>
+      <td>126</td>
+      <td>78</td>
+      <td>59</td>
+      <td>0.5935</td>
+      <td>0.5870</td>
+      <td>0.5564</td>
+      <td>0.4436</td>
+      <td>0.3824</td>
+    </tr>
+    <tr>
+      <td>Baseline</td>
+      <td>49</td>
+      <td>163</td>
+      <td>41</td>
+      <td>84</td>
+      <td>0.6291</td>
+      <td>0.5837</td>
+      <td>0.3684</td>
+      <td>0.6316</td>
+      <td>0.2010</td>
+    </tr>
+  </tbody>
+</table>
+<h2>BLV SafeEgoNav TP/TN/FP/FN</h2>
+<img src="audit_01_blv_safeegonav_tp_tn_fp_fn.png" style="max-width:950px;width:100%;border:1px solid #ddd;margin:8px 0;">
+<h2>BLV baseline vs SafeEgoNav</h2>
+<img src="audit_02_blv_baseline_vs_safeegonav_same_images.png" style="max-width:950px;width:100%;border:1px solid #ddd;margin:8px 0;">
+<h2>BLV failure cases</h2>
+<img src="audit_03_blv_failure_cases_fn_fp.png" style="max-width:950px;width:100%;border:1px solid #ddd;margin:8px 0;">
+<h2>BLV selected model summary</h2>
+<img src="audit_04_blv_selected_model_summary.png" style="max-width:950px;width:100%;border:1px solid #ddd;margin:8px 0;">
+<h2>VizWiz raw prompt examples</h2>
+<img src="audit_05_vizwiz_raw_prompt_examples.png" style="max-width:950px;width:100%;border:1px solid #ddd;margin:8px 0;">
+<h2>VizWiz prompt comparison</h2>
+<img src="audit_06_vizwiz_prompt_mode_comparison.png" style="max-width:950px;width:100%;border:1px solid #ddd;margin:8px 0;">
+<h2>Dataset visual overview</h2>
+<img src="audit_07_dataset_visual_overview.png" style="max-width:950px;width:100%;border:1px solid #ddd;margin:8px 0;">
+</body></html>
